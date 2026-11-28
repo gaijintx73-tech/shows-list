@@ -2125,13 +2125,8 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-28",
   "shows": [
-   {
-    "artist": "Yuri & Lucero",
-    "date": "2026-11-27",
-    "venue": "Smart Financial Centre"
-   },
    {
     "artist": "Leslie Odom, Jr.",
     "date": "2026-11-28",
@@ -2191,6 +2186,11 @@
     "artist": "Gipsy Kings Featuring Nicolas Reyes",
     "date": "2027-02-09",
     "venue": "Smart Financial Centre"
+   },
+   {
+    "artist": "The Legend of Korra",
+    "date": "2027-02-11",
+    "venue": "Smart Financial Centre"
    }
   ]
  },
@@ -2218,13 +2218,13 @@
   "as_of": "2026-11-28",
   "shows": [
    {
-    "artist": "Dead Starr @okok_st6rr - 8PM, Demi Dangerous @demidangerous - 9PM, Yo Boi C-Dub @yo_boi_cw - 10PM, KrewMinor @krew_minor - 11PM w/ special guests (Nickyy Danger @nickyydanger & WYND @wynd.0)",
-    "date": "2026-11-28",
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "SHFL Xmas Party",
-    "date": "2026-12-20",
+    "artist": "Manifesto",
+    "date": "2026-11-29",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2233,8 +2233,8 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
+    "artist": "SHFL Xmas Party",
+    "date": "2026-12-20",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2243,8 +2243,8 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Manifesto",
-    "date": "2026-11-29",
+    "artist": "Dead Starr @okok_st6rr - 8PM, Demi Dangerous @demidangerous - 9PM, Yo Boi C-Dub @yo_boi_cw - 10PM, KrewMinor @krew_minor - 11PM w/ special guests (Nickyy Danger @nickyydanger & WYND @wynd.0)",
+    "date": "2026-11-28",
     "venue": "Super Happy Fun Land"
    }
   ]
