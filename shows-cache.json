@@ -1,12 +1,7 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "Fever Dream w/ Nibiru, 8Bit Crush, Kidd Ruin, The Monochrome Suns",
-    "date": "2026-11-28",
-    "venue": "1810 Ojeman"
-   },
    {
     "artist": "The Black Rose Winter Gathering",
     "date": "2026-12-05",
@@ -155,13 +150,8 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "Glitch A Match: PowerPoint Pitch Your Single Friend \ud83c\udfae\u2728",
-    "date": "2026-11-28",
-    "venue": "Axelrad"
-   },
    {
     "artist": "ATTIC",
     "date": "2027-04-10",
@@ -170,13 +160,8 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "Distance of Thought, Warhog, Eden-6.",
-    "date": "2026-11-28",
-    "venue": "BFE Rock Club"
-   },
    {
     "artist": "BFE Rock Club Christmas Party!",
     "date": "2026-12-04",
@@ -205,7 +190,7 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
    {
     "artist": "Houston Plant Market",
@@ -485,18 +470,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "Racket Debut at Dan Electros",
-    "date": "2026-11-28",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "(PRIVATE PARTY) Katy Taylor 10-Year High School Reunion",
-    "date": "2026-11-28",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Sunami Force and H Kumi Foundation Fundraiser",
     "date": "2026-11-29",
@@ -1550,18 +1525,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "Slaid Cleaves",
-    "date": "2026-11-28",
-    "venue": "McGonigel's Mucky Duck"
-   },
-   {
-    "artist": "Liz Longley",
-    "date": "2026-11-28",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Open Mic",
     "date": "2026-11-30",
@@ -2025,13 +1990,8 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "80\u2019s Night!",
-    "date": "2026-11-28",
-    "venue": "Numbers"
-   },
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
     "date": "2026-12-04",
@@ -2080,7 +2040,7 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
    {
     "artist": "Blair Socci - Friday 7:30",
@@ -2100,6 +2060,11 @@
    {
     "artist": "Blair Socci - Saturday 9:30",
     "date": "2026-12-05",
+    "venue": "Rudyard's"
+   },
+   {
+    "artist": "Carter Anderson",
+    "date": "2026-12-11",
     "venue": "Rudyard's"
    }
   ]
@@ -2125,13 +2090,8 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "Leslie Odom, Jr.",
-    "date": "2026-11-28",
-    "venue": "Smart Financial Centre"
-   },
    {
     "artist": "Outlander In Concert",
     "date": "2026-11-29",
@@ -2191,17 +2151,17 @@
     "artist": "The Legend of Korra",
     "date": "2027-02-11",
     "venue": "Smart Financial Centre"
+   },
+   {
+    "artist": "TOBYMAC with Jeremy Camp, Seph Schlueter & Katy Nichole",
+    "date": "2027-02-12",
+    "venue": "Smart Financial Centre"
    }
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "Move Dance Family 6th Annual Nutcracker Production",
-    "date": "2026-11-28",
-    "venue": "Stafford Centre"
-   },
    {
     "artist": "Darci Lynne and Friends: 2026 Christmas Tour",
     "date": "2026-12-03",
@@ -2211,12 +2171,22 @@
     "artist": "Fort Bend Symphony Orchestra and Chorus - Deck the Halls",
     "date": "2026-12-06",
     "venue": "Stafford Centre"
+   },
+   {
+    "artist": "2026 Empower Senior Citizens Resource Fair",
+    "date": "2026-12-09",
+    "venue": "Stafford Centre"
    }
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
+   {
+    "artist": "SHFL Xmas Party",
+    "date": "2026-12-20",
+    "venue": "Super Happy Fun Land"
+   },
    {
     "artist": "Jiggy Zaza",
     "date": "2027-01-23",
@@ -2228,23 +2198,13 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Black Punk Black Friday Listening Party",
-    "date": "2026-12-11",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "SHFL Xmas Party",
-    "date": "2026-12-20",
-    "venue": "Super Happy Fun Land"
-   },
-   {
     "artist": "Houston Krampus Krampage",
     "date": "2026-12-05",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Dead Starr @okok_st6rr - 8PM, Demi Dangerous @demidangerous - 9PM, Yo Boi C-Dub @yo_boi_cw - 10PM, KrewMinor @krew_minor - 11PM w/ special guests (Nickyy Danger @nickyydanger & WYND @wynd.0)",
-    "date": "2026-11-28",
+    "artist": "Black Punk Black Friday Listening Party",
+    "date": "2026-12-11",
     "venue": "Super Happy Fun Land"
    }
   ]
@@ -2370,7 +2330,7 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
    {
     "artist": "Frog Hair - Spain Colored Orange - Houston Rock n' Roll Party",
@@ -2475,13 +2435,8 @@
   ]
  },
  "The End": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "COUNT34CULT w/ GHOST DATA, Heat Ray, Virtual Dave",
-    "date": "2026-11-28",
-    "venue": "The End"
-   },
    {
     "artist": "Peacemaker// Oriena",
     "date": "2026-12-03",
@@ -2635,28 +2590,8 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "Ryem The Duo",
-    "date": "2026-11-28",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "JP Lee",
-    "date": "2026-11-28",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "Nathan Quick",
-    "date": "2026-11-28",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "Alejandro Miramontes",
-    "date": "2026-11-28",
-    "venue": "The Rustic"
-   },
    {
     "artist": "AJ Santana",
     "date": "2026-11-29",
@@ -2830,13 +2765,8 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "The Suffers with special guest Hasaan Olu",
-    "date": "2026-11-28",
-    "venue": "The Secret Group"
-   },
    {
     "artist": "93FEETOFSMOKE x Fats'e",
     "date": "2026-12-04",
@@ -2865,11 +2795,6 @@
    {
     "artist": "Madds Buckley",
     "date": "2027-02-05",
-    "venue": "The Secret Group"
-   },
-   {
-    "artist": "The Suffers with special guest Hasaan Olu",
-    "date": "2026-11-28",
     "venue": "The Secret Group"
    },
    {
@@ -3060,18 +2985,8 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "shows": [
-   {
-    "artist": "2000\u2019s Rave",
-    "date": "2026-11-28",
-    "venue": "White Oak Music Hall"
-   },
-   {
-    "artist": "Gimme Gimme Disco",
-    "date": "2026-11-28",
-    "venue": "White Oak Music Hall"
-   },
    {
     "artist": "Pretty Sick",
     "date": "2026-11-29",
@@ -3088,12 +3003,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Bella White",
+    "artist": "Pi\u2019erre Bourne: Made In Paris",
     "date": "2026-12-06",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Pi\u2019erre Bourne: Made In Paris",
+    "artist": "Bella White",
     "date": "2026-12-06",
     "venue": "White Oak Music Hall"
    },
