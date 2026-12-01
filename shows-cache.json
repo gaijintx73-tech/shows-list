@@ -1,6 +1,6 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "The Black Rose Winter Gathering",
@@ -10,13 +10,8 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "shows": [
-   {
-    "artist": "BEAT: Belew/Vai/Levin/Bozzio Performing the Music of KING CRIMSON",
-    "date": "2026-11-28",
-    "venue": "713 Music Hall"
-   },
    {
     "artist": "93Q Star Party",
     "date": "2026-12-01",
@@ -150,7 +145,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "ATTIC",
@@ -160,7 +155,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "BFE Rock Club Christmas Party!",
@@ -190,7 +185,7 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "Beats Antique",
@@ -290,13 +285,8 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "shows": [
-   {
-    "artist": "Trivium",
-    "date": "2026-11-28",
-    "venue": "Bayou Music Center"
-   },
    {
     "artist": "Trippie Redd - The Non-disclosure Agreement Tour",
     "date": "2026-12-01",
@@ -313,7 +303,7 @@
     "venue": "Bayou Music Center"
    },
    {
-    "artist": "William Beckmann - Las Posadas Tour",
+    "artist": "William Beckmann - Las Posadas Tour with special guest June & Giles",
     "date": "2026-12-17",
     "venue": "Bayou Music Center"
    },
@@ -385,13 +375,8 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "shows": [
-   {
-    "artist": "Deathpact (18 and Over)",
-    "date": "2026-11-28",
-    "venue": "DUCTWORK"
-   },
    {
     "artist": "Chris Lorenzo (18 and Over)",
     "date": "2026-12-04",
@@ -465,18 +450,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
-   {
-    "artist": "Boomtown Dance Party!",
-    "date": "2026-11-30",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "Karaoke Mondays",
-    "date": "2026-11-30",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Shawn Allen's Music Mixer & Jam",
     "date": "2026-12-01",
@@ -985,23 +960,8 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "shows": [
-   {
-    "artist": "R&B ONLY LIVE - Houston, TX",
-    "date": "2026-11-28",
-    "venue": "House of Blues"
-   },
-   {
-    "artist": "Alexander James : The Better Man Tour",
-    "date": "2026-11-29",
-    "venue": "House of Blues"
-   },
-   {
-    "artist": "Noodah05",
-    "date": "2026-11-29",
-    "venue": "House of Blues"
-   },
    {
     "artist": "Still Searching",
     "date": "2026-12-02",
@@ -1318,6 +1278,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "Tamar Braxton",
+    "date": "2027-04-11",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "Sasha Keable - Act Right Tour",
     "date": "2027-04-19",
     "venue": "House of Blues"
@@ -1365,18 +1330,8 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "shows": [
-   {
-    "artist": "King George & Cupid",
-    "date": "2026-11-28",
-    "venue": "Houston Arena Theatre"
-   },
-   {
-    "artist": "Jodeci - 35th Anniversary Tour of Forever My Lady",
-    "date": "2026-11-29",
-    "venue": "Houston Arena Theatre"
-   },
    {
     "artist": "La Arrolladora Banda Lim\u00f3n",
     "date": "2026-12-05",
@@ -1395,6 +1350,11 @@
    {
     "artist": "Chris Cagle",
     "date": "2026-12-31",
+    "venue": "Houston Arena Theatre"
+   },
+   {
+    "artist": "Morris Day & The Time, The Bar-Kays & Sheila E",
+    "date": "2027-01-15",
     "venue": "Houston Arena Theatre"
    },
    {
@@ -1425,6 +1385,16 @@
    {
     "artist": "K. Michelle & Lyfe Jennings",
     "date": "2027-02-27",
+    "venue": "Houston Arena Theatre"
+   },
+   {
+    "artist": "Myriam Hernandez",
+    "date": "2027-05-28",
+    "venue": "Houston Arena Theatre"
+   },
+   {
+    "artist": "FLANS 40 - Sin Control Tour",
+    "date": "2027-05-29",
     "venue": "Houston Arena Theatre"
    }
   ]
@@ -1515,13 +1485,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
-   {
-    "artist": "Open Mic",
-    "date": "2026-11-30",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Libby Koch - Lainey Balagia - Katie Rushing",
     "date": "2026-12-01",
@@ -1888,6 +1853,11 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
+    "artist": "Paul English Quartet",
+    "date": "2027-02-16",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
     "artist": "Micky and the Motorcars",
     "date": "2027-02-18",
     "venue": "McGonigel's Mucky Duck"
@@ -1953,6 +1923,11 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
+    "artist": "Josh Rouse",
+    "date": "2027-04-01",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
     "artist": "Cory Branan",
     "date": "2027-04-06",
     "venue": "McGonigel's Mucky Duck"
@@ -1985,7 +1960,7 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
@@ -2045,7 +2020,7 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "Blair Socci - Friday 7:30",
@@ -2075,13 +2050,8 @@
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "shows": [
-   {
-    "artist": "Waterparks",
-    "date": "2026-11-28",
-    "venue": "Scout Bar"
-   },
    {
     "artist": "Eyes Set To Kill w/ Sicksense",
     "date": "2026-12-05",
@@ -2160,7 +2130,7 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "Darci Lynne and Friends: 2026 Christmas Tour",
@@ -2180,8 +2150,23 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
+   {
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "SHFL Xmas Party",
+    "date": "2026-12-20",
+    "venue": "Super Happy Fun Land"
+   },
    {
     "artist": "Black Punk Black Friday Listening Party",
     "date": "2026-12-11",
@@ -2191,32 +2176,12 @@
     "artist": "Houston Krampus Krampage",
     "date": "2026-12-05",
     "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "SHFL Xmas Party",
-    "date": "2026-12-20",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
-    "venue": "Super Happy Fun Land"
    }
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "shows": [
-   {
-    "artist": "Noodah05",
-    "date": "2026-11-29",
-    "venue": "The Bronze Peacock"
-   },
    {
     "artist": "Venna",
     "date": "2026-12-13",
@@ -2330,7 +2295,7 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "Frog Hair - Spain Colored Orange - Houston Rock n' Roll Party",
@@ -2435,7 +2400,7 @@
   ]
  },
  "The End": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "Peacemaker// Oriena",
@@ -2590,7 +2555,7 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "Louis Adams Diaz",
@@ -2755,7 +2720,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "93FEETOFSMOKE x Fats'e",
@@ -2820,7 +2785,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "Disney Worlds Collide Concert Tour w/ Disney Descendant's: Zombies",
@@ -2955,7 +2920,7 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "Svdden Death - Ages",
@@ -2975,7 +2940,7 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "shows": [
    {
     "artist": "The Black Angels",
@@ -3373,7 +3338,7 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Sam Barber: The Outlier World Tour",
+    "artist": "Sam Barber \u2013 The Outlier Tour",
     "date": "2027-05-16",
     "venue": "White Oak Music Hall"
    },
