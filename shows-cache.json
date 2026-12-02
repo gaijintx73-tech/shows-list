@@ -1,6 +1,6 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "The Black Rose Winter Gathering",
@@ -145,7 +145,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "ATTIC",
@@ -155,7 +155,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "BFE Rock Club Christmas Party!",
@@ -185,7 +185,7 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Beats Antique",
@@ -450,13 +450,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
-   {
-    "artist": "Shawn Allen's Music Mixer & Jam",
-    "date": "2026-12-01",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Guy Vincent",
     "date": "2026-12-02",
@@ -485,6 +480,11 @@
    {
     "artist": "Kendall Street Company: Yodeling Astroman Tour",
     "date": "2026-12-06",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Houston Music Scene Mixer: How to Promote",
+    "date": "2026-12-07",
     "venue": "Dan Electro's"
    },
    {
@@ -523,8 +523,18 @@
     "venue": "Dan Electro's"
    },
    {
+    "artist": "Robert Hartye Band",
+    "date": "2026-12-13",
+    "venue": "Dan Electro's"
+   },
+   {
     "artist": "End of The Year Punk Party w/ BFN Productions",
     "date": "2026-12-13",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Houston Business Group Happy Hour",
+    "date": "2026-12-14",
     "venue": "Dan Electro's"
    },
    {
@@ -568,6 +578,11 @@
     "venue": "Dan Electro's"
    },
    {
+    "artist": "Cookies with Claus Client Appreciation Hang",
+    "date": "2026-12-20",
+    "venue": "Dan Electro's"
+   },
+   {
     "artist": "Nightbird - A Fleetwood Mac Tribute",
     "date": "2026-12-20",
     "venue": "Dan Electro's"
@@ -598,12 +613,27 @@
     "venue": "Dan Electro's"
    },
    {
+    "artist": "22nd Annual Trills The Season",
+    "date": "2026-12-23",
+    "venue": "Dan Electro's"
+   },
+   {
     "artist": "The Monicas No More Xmas 90\u2019s Bash! w/ Starleague",
     "date": "2026-12-26",
     "venue": "Dan Electro's"
    },
    {
-    "artist": "Boomtown Dance Party!",
+    "artist": "Sofar Sounds at Dan Electro\u2019s",
+    "date": "2026-12-27",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Charlie Danger\u2019s Dangerous Nights vol. VI",
+    "date": "2026-12-27",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Raa\u2019 Tansiel",
     "date": "2026-12-28",
     "venue": "Dan Electro's"
    },
@@ -615,6 +645,16 @@
    {
     "artist": "Shawn Allen's Music Mixer & Jam",
     "date": "2026-12-29",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Texas Tyson Webb and the Outlaw Boogie + The Amazing Bozo",
+    "date": "2026-12-30",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "A Very Funky New Years w/ Bayou City Funk, Griffin Swank & the Hubble Space Parade + Oliver Penn",
+    "date": "2026-12-31",
     "venue": "Dan Electro's"
    },
    {
@@ -1485,13 +1525,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
-   {
-    "artist": "Libby Koch - Lainey Balagia - Katie Rushing",
-    "date": "2026-12-01",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Irish Session",
     "date": "2026-12-02",
@@ -1873,6 +1908,11 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
+    "artist": "Verlon Thompson",
+    "date": "2027-02-25",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
     "artist": "Beat Root Revival",
     "date": "2027-02-26",
     "venue": "McGonigel's Mucky Duck"
@@ -1960,7 +2000,7 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
@@ -2020,7 +2060,7 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Blair Socci - Friday 7:30",
@@ -2065,7 +2105,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Billy Strings",
@@ -2130,7 +2170,7 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Darci Lynne and Friends: 2026 Christmas Tour",
@@ -2150,11 +2190,11 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
+    "artist": "Houston Krampus Krampage",
+    "date": "2026-12-05",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2163,18 +2203,18 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "SHFL Xmas Party",
-    "date": "2026-12-20",
-    "venue": "Super Happy Fun Land"
-   },
-   {
     "artist": "Black Punk Black Friday Listening Party",
     "date": "2026-12-11",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Houston Krampus Krampage",
-    "date": "2026-12-05",
+    "artist": "SHFL Xmas Party",
+    "date": "2026-12-20",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
     "venue": "Super Happy Fun Land"
    }
   ]
@@ -2295,7 +2335,7 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Frog Hair - Spain Colored Orange - Houston Rock n' Roll Party",
@@ -2400,7 +2440,7 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Peacemaker// Oriena",
@@ -2555,7 +2595,7 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Louis Adams Diaz",
@@ -2720,7 +2760,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "93FEETOFSMOKE x Fats'e",
@@ -2940,7 +2980,7 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "The Black Angels",
@@ -2968,12 +3008,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "james K",
+    "artist": "DJ Meredith Marks: YOU. CAN. DANCE. TOUR Season 7 Watch Party",
     "date": "2026-12-09",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "DJ Meredith Marks: YOU. CAN. DANCE. TOUR Season 7 Watch Party",
+    "artist": "james K",
     "date": "2026-12-09",
     "venue": "White Oak Music Hall"
    },
@@ -3068,6 +3108,11 @@
     "venue": "White Oak Music Hall"
    },
    {
+    "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
+    "date": "2027-01-23",
+    "venue": "White Oak Music Hall"
+   },
+   {
     "artist": "Jon Spencer",
     "date": "2027-01-29",
     "venue": "White Oak Music Hall"
@@ -3088,6 +3133,11 @@
     "venue": "White Oak Music Hall"
    },
    {
+    "artist": "ONE DIRECTION NIGHT",
+    "date": "2027-02-12",
+    "venue": "White Oak Music Hall"
+   },
+   {
     "artist": "Girl Ultra: el Tour de RRRomeo",
     "date": "2027-02-17",
     "venue": "White Oak Music Hall"
@@ -3104,6 +3154,11 @@
    },
    {
     "artist": "Johnnie Guilbert",
+    "date": "2027-02-21",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "Forrest Nolan: Indie Movie Soundtrack Live",
     "date": "2027-02-21",
     "venue": "White Oak Music Hall"
    },
@@ -3148,8 +3203,18 @@
     "venue": "White Oak Music Hall"
    },
    {
+    "artist": "Rev3rent \u2013 She Let the World Run Rampant Tour",
+    "date": "2027-03-03",
+    "venue": "White Oak Music Hall"
+   },
+   {
     "artist": "The Strike",
     "date": "2027-03-04",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "Radio Free Alice",
+    "date": "2027-03-05",
     "venue": "White Oak Music Hall"
    },
    {
@@ -3158,8 +3223,8 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Radio Free Alice",
-    "date": "2027-03-05",
+    "artist": "Dayseeker: The Creature In The Black Night Tour",
+    "date": "2027-03-06",
     "venue": "White Oak Music Hall"
    },
    {
@@ -3185,6 +3250,11 @@
    {
     "artist": "Midrift",
     "date": "2027-03-10",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "Christopher ANTON w Route 101: Depeche Mode Tribute & Vertigo Blue TM",
+    "date": "2027-03-13",
     "venue": "White Oak Music Hall"
    },
    {
@@ -3253,6 +3323,16 @@
     "venue": "White Oak Music Hall"
    },
    {
+    "artist": "SZN4 \u2013 I Fear Tour",
+    "date": "2027-04-05",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "Power Trip",
+    "date": "2027-04-09",
+    "venue": "White Oak Music Hall"
+   },
+   {
     "artist": "CHVRCHES LIVE 2027",
     "date": "2027-04-09",
     "venue": "White Oak Music Hall"
@@ -3298,12 +3378,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Akriila",
+    "artist": "Terrian \u2013 Mad Big World Tour",
     "date": "2027-04-24",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Terrian \u2013 Mad Big World Tour",
+    "artist": "Akriila",
     "date": "2027-04-24",
     "venue": "White Oak Music Hall"
    },
@@ -3340,6 +3420,11 @@
    {
     "artist": "Sam Barber \u2013 The Outlier Tour",
     "date": "2027-05-16",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "Cavetown: Running With Scissors North American Tour Pt. 2",
+    "date": "2027-05-20",
     "venue": "White Oak Music Hall"
    },
    {
