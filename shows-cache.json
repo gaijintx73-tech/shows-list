@@ -10,13 +10,8 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
-   {
-    "artist": "93Q Star Party",
-    "date": "2026-12-01",
-    "venue": "713 Music Hall"
-   },
    {
     "artist": "Naughty or Nice Tour",
     "date": "2026-12-03",
@@ -110,6 +105,11 @@
    {
     "artist": "Ben Folds Five On Tour",
     "date": "2027-04-21",
+    "venue": "713 Music Hall"
+   },
+   {
+    "artist": "PRESIDENT: LIVE ACROSS NORTH AMERICA 2027",
+    "date": "2027-04-30",
     "venue": "713 Music Hall"
    },
    {
@@ -285,13 +285,8 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
-   {
-    "artist": "Trippie Redd - The Non-disclosure Agreement Tour",
-    "date": "2026-12-01",
-    "venue": "Bayou Music Center"
-   },
    {
     "artist": "Smith & Myers",
     "date": "2026-12-15",
@@ -375,7 +370,7 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Chris Lorenzo (18 and Over)",
@@ -1000,7 +995,7 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Still Searching",
@@ -1100,6 +1095,11 @@
    {
     "artist": "TesseracT",
     "date": "2027-01-18",
+    "venue": "House of Blues"
+   },
+   {
+    "artist": "Brothel in Belize",
+    "date": "2027-01-21",
     "venue": "House of Blues"
    },
    {
@@ -1238,6 +1238,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "Andrea Bejar",
+    "date": "2027-03-06",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "Michelle Branch: Everywhere And Back Again Tour",
     "date": "2027-03-07",
     "venue": "House of Blues"
@@ -1275,6 +1280,11 @@
    {
     "artist": "TORI KELLY - GOD MUST REALLY LOVE ME WORLD TOUR",
     "date": "2027-03-25",
+    "venue": "House of Blues"
+   },
+   {
+    "artist": "The Starting Line",
+    "date": "2027-03-26",
     "venue": "House of Blues"
    },
    {
@@ -1323,6 +1333,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "B\u00f4a",
+    "date": "2027-04-18",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "Sasha Keable - Act Right Tour",
     "date": "2027-04-19",
     "venue": "House of Blues"
@@ -1366,17 +1381,17 @@
     "artist": "AVATAR: Across The Underworld",
     "date": "2027-05-20",
     "venue": "House of Blues"
+   },
+   {
+    "artist": "NATANYA - MORE ATTITUDE TOUR",
+    "date": "2027-05-28",
+    "venue": "House of Blues"
    }
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
-   {
-    "artist": "La Arrolladora Banda Lim\u00f3n",
-    "date": "2026-12-05",
-    "venue": "Houston Arena Theatre"
-   },
    {
     "artist": "Tracy Byrd",
     "date": "2026-12-11",
@@ -1425,6 +1440,11 @@
    {
     "artist": "K. Michelle & Lyfe Jennings",
     "date": "2027-02-27",
+    "venue": "Houston Arena Theatre"
+   },
+   {
+    "artist": "La Arrolladora Banda Lim\u00f3n",
+    "date": "2027-04-17",
     "venue": "Houston Arena Theatre"
    },
    {
@@ -2090,7 +2110,7 @@
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Eyes Set To Kill w/ Sicksense",
@@ -2220,7 +2240,7 @@
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Venna",
@@ -2230,6 +2250,11 @@
    {
     "artist": "ksuuvi",
     "date": "2026-12-18",
+    "venue": "The Bronze Peacock"
+   },
+   {
+    "artist": "Brothel in Belize",
+    "date": "2027-01-21",
     "venue": "The Bronze Peacock"
    },
    {
@@ -2308,6 +2333,11 @@
     "venue": "The Bronze Peacock"
    },
    {
+    "artist": "Andrea Bejar",
+    "date": "2027-03-06",
+    "venue": "The Bronze Peacock"
+   },
+   {
     "artist": "Katherine Li: I love you, or whatever Tour",
     "date": "2027-03-13",
     "venue": "The Bronze Peacock"
@@ -2330,6 +2360,11 @@
    {
     "artist": "Yendry",
     "date": "2027-05-15",
+    "venue": "The Bronze Peacock"
+   },
+   {
+    "artist": "NATANYA - MORE ATTITUDE TOUR",
+    "date": "2027-05-28",
     "venue": "The Bronze Peacock"
    }
   ]
@@ -2825,7 +2860,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Disney Worlds Collide Concert Tour w/ Disney Descendant's: Zombies",
@@ -2956,11 +2991,21 @@
     "artist": "Marc Anthony",
     "date": "2027-05-02",
     "venue": "Toyota Center"
+   },
+   {
+    "artist": "Def Leppard and Goo Goo Dolls",
+    "date": "2027-06-01",
+    "venue": "Toyota Center"
+   },
+   {
+    "artist": "Def Leppard and Goo Goo Dolls",
+    "date": "2027-06-01",
+    "venue": "Toyota Center"
    }
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Svdden Death - Ages",
