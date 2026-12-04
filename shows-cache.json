@@ -253,6 +253,11 @@
     "venue": "Bad Astronaut Brewing"
    },
    {
+    "artist": "Gio Chamba Live in Houston w / Cucucuy",
+    "date": "2027-01-02",
+    "venue": "Bad Astronaut Brewing"
+   },
+   {
     "artist": "MOM AND POP CARD SHOW",
     "date": "2027-01-10",
     "venue": "Bad Astronaut Brewing"
@@ -295,6 +300,16 @@
    {
     "artist": "Sungazer with Button Masher",
     "date": "2027-03-11",
+    "venue": "Bad Astronaut Brewing"
+   },
+   {
+    "artist": "Vincemp3",
+    "date": "2027-03-20",
+    "venue": "Bad Astronaut Brewing"
+   },
+   {
+    "artist": "Point North - The Monument World Tour",
+    "date": "2027-05-06",
     "venue": "Bad Astronaut Brewing"
    },
    {
@@ -650,6 +665,11 @@
    {
     "artist": "22nd Annual Trills The Season",
     "date": "2026-12-23",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Racket",
+    "date": "2026-12-26",
     "venue": "Dan Electro's"
    },
    {
@@ -1873,6 +1893,11 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
+    "artist": "Patrice Pike",
+    "date": "2027-01-29",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
     "artist": "John Baumann",
     "date": "2027-01-29",
     "venue": "McGonigel's Mucky Duck"
@@ -1955,6 +1980,16 @@
    {
     "artist": "Micky and the Motorcars",
     "date": "2027-02-18",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
+    "artist": "Bob Schneider",
+    "date": "2027-02-19",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
+    "artist": "Bob Schneider",
+    "date": "2027-02-19",
     "venue": "McGonigel's Mucky Duck"
    },
    {
@@ -2123,6 +2158,11 @@
     "venue": "Numbers"
    },
    {
+    "artist": "Closed Christmas Day",
+    "date": "2026-12-25",
+    "venue": "Numbers"
+   },
+   {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
     "date": "2026-12-25",
     "venue": "Numbers"
@@ -2195,7 +2235,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "shows": [
    {
     "artist": "Billy Strings",
@@ -2256,6 +2296,11 @@
     "artist": "TOBYMAC with Jeremy Camp, Seph Schlueter & Katy Nichole",
     "date": "2027-02-12",
     "venue": "Smart Financial Centre"
+   },
+   {
+    "artist": "Romeo & Juliet in Concert",
+    "date": "2027-02-26",
+    "venue": "Smart Financial Centre"
    }
   ]
  },
@@ -2271,6 +2316,11 @@
     "artist": "2026 Empower Senior Citizens Resource Fair",
     "date": "2026-12-09",
     "venue": "Stafford Centre"
+   },
+   {
+    "artist": "The Nutcracker - Fri. Evening",
+    "date": "2026-12-11",
+    "venue": "Stafford Centre"
    }
   ]
  },
@@ -2278,23 +2328,8 @@
   "as_of": "2026-12-04",
   "shows": [
    {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Manifesto",
-    "date": "2026-12-27",
-    "venue": "Super Happy Fun Land"
-   },
-   {
     "artist": "Houston Krampus Krampage",
     "date": "2026-12-05",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2303,13 +2338,28 @@
     "venue": "Super Happy Fun Land"
    },
    {
+    "artist": "Black Punk Black Friday Listening Party",
+    "date": "2026-12-11",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "Swamp Rock",
     "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Black Punk Black Friday Listening Party",
-    "date": "2026-12-11",
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Manifesto",
+    "date": "2026-12-27",
     "venue": "Super Happy Fun Land"
    }
   ]
@@ -2710,13 +2760,8 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "shows": [
-   {
-    "artist": "Susan Hickman",
-    "date": "2026-12-03",
-    "venue": "The Rustic"
-   },
    {
     "artist": "William James",
     "date": "2026-12-04",
