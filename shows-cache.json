@@ -718,8 +718,13 @@
     "venue": "Dan Electro's"
    },
    {
-    "artist": "Thursday Nights with Nether Hour 1/14",
-    "date": "2027-01-14",
+    "artist": "ZZ King: A ZZ Top Tribute",
+    "date": "2027-01-17",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Thursday Nights with Nether Hour 1/21",
+    "date": "2027-01-21",
     "venue": "Dan Electro's"
    },
    {
@@ -2210,7 +2215,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-05",
   "shows": [
    {
     "artist": "Billy Strings",
@@ -2271,6 +2276,11 @@
     "artist": "TOBYMAC with Jeremy Camp, Seph Schlueter & Katy Nichole",
     "date": "2027-02-12",
     "venue": "Smart Financial Centre"
+   },
+   {
+    "artist": "Romeo & Juliet in Concert",
+    "date": "2027-02-26",
+    "venue": "Smart Financial Centre"
    }
   ]
  },
@@ -2298,8 +2308,8 @@
   "as_of": "2026-12-05",
   "shows": [
    {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2308,8 +2318,13 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
+    "artist": "SHFL Xmas Party",
+    "date": "2026-12-20",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2318,18 +2333,13 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "SHFL Xmas Party",
-    "date": "2026-12-20",
-    "venue": "Super Happy Fun Land"
-   },
-   {
     "artist": "Manifesto",
     "date": "2026-12-27",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    }
   ]
