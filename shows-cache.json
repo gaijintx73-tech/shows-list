@@ -1,12 +1,7 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
-   {
-    "artist": "The Black Rose Winter Gathering",
-    "date": "2026-12-05",
-    "venue": "1810 Ojeman"
-   },
    {
     "artist": "AJ Miller Band, Gold Standard Band, Tucker Club, LOud Buffalo, John Evens, Van Buchanan, Hight Meadow Drifters, Tommy The Snake man, Dead man's hand, Patrick Latham, Underwood,, Opie Hendrix, Judas Peach, Whitt-Ness, Honey Locust",
     "date": "2026-12-06",
@@ -15,7 +10,7 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "TYLA - THE A*POP WORLD TOUR",
@@ -145,7 +140,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "ATTIC",
@@ -155,13 +150,8 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
-   {
-    "artist": "Galactic Cowboys w/ Framing Skeletons",
-    "date": "2026-12-05",
-    "venue": "BFE Rock Club"
-   },
    {
     "artist": "White Open Throttle Christmas Pre-Party",
     "date": "2026-12-11",
@@ -180,11 +170,11 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
-    "artist": "LETDOWN. The Happy Tour",
-    "date": "2026-12-05",
+    "artist": "The Mando Market Christmas",
+    "date": "2026-12-06",
     "venue": "Bad Astronaut Brewing"
    },
    {
@@ -315,7 +305,7 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "Smith & Myers",
@@ -400,13 +390,8 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
-   {
-    "artist": "Sullivan King (18 and Over)",
-    "date": "2026-12-05",
-    "venue": "DUCTWORK"
-   },
    {
     "artist": "SIDEPIECE (18 and Over)",
     "date": "2026-12-11",
@@ -500,18 +485,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
-   {
-    "artist": "George Murphy Band",
-    "date": "2026-12-05",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "Emo Night Houston: Nightmare Before Christmas",
-    "date": "2026-12-05",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Femme & Fury Sunday",
     "date": "2026-12-06",
@@ -653,7 +628,7 @@
     "venue": "Dan Electro's"
    },
    {
-    "artist": "22nd Annual Trills The Season",
+    "artist": "Christmas Country and Cumbia Night",
     "date": "2026-12-23",
     "venue": "Dan Electro's"
    },
@@ -678,7 +653,7 @@
     "venue": "Dan Electro's"
    },
    {
-    "artist": "Boomtown Dance Party!",
+    "artist": "Boomtown Brass Band",
     "date": "2026-12-28",
     "venue": "Dan Electro's"
    },
@@ -1055,7 +1030,7 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "Boney James",
@@ -1445,7 +1420,7 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "Tracy Byrd",
@@ -1510,6 +1485,11 @@
    {
     "artist": "FLANS 40 - Sin Control Tour",
     "date": "2027-05-29",
+    "venue": "Houston Arena Theatre"
+   },
+   {
+    "artist": "El\u00edas Medina",
+    "date": "2027-06-05",
     "venue": "Houston Arena Theatre"
    }
   ]
@@ -1600,18 +1580,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
-   {
-    "artist": "Sunny Sweeney",
-    "date": "2026-12-05",
-    "venue": "McGonigel's Mucky Duck"
-   },
-   {
-    "artist": "Sunny Sweeney",
-    "date": "2026-12-05",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Open Mic",
     "date": "2026-12-07",
@@ -2120,13 +2090,8 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
-   {
-    "artist": "AK1200 \u2013 DJ DARA \u2013 DIESELBOY",
-    "date": "2026-12-05",
-    "venue": "Numbers"
-   },
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
     "date": "2026-12-11",
@@ -2180,33 +2145,28 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
-   {
-    "artist": "Blair Socci - Saturday 7:30",
-    "date": "2026-12-05",
-    "venue": "Rudyard's"
-   },
-   {
-    "artist": "Blair Socci - Saturday 9:30",
-    "date": "2026-12-05",
-    "venue": "Rudyard's"
-   },
    {
     "artist": "Carter Anderson",
     "date": "2026-12-11",
+    "venue": "Rudyard's"
+   },
+   {
+    "artist": "Shafi Hossain",
+    "date": "2026-12-18",
+    "venue": "Rudyard's"
+   },
+   {
+    "artist": "Shafi Hossain",
+    "date": "2026-12-18",
     "venue": "Rudyard's"
    }
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
-   {
-    "artist": "Eyes Set To Kill w/ Sicksense",
-    "date": "2026-12-05",
-    "venue": "Scout Bar"
-   },
    {
     "artist": "Mickey Avalon",
     "date": "2027-01-15",
@@ -2215,7 +2175,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-02",
   "shows": [
    {
     "artist": "Billy Strings",
@@ -2276,16 +2236,11 @@
     "artist": "TOBYMAC with Jeremy Camp, Seph Schlueter & Katy Nichole",
     "date": "2027-02-12",
     "venue": "Smart Financial Centre"
-   },
-   {
-    "artist": "Romeo & Juliet in Concert",
-    "date": "2027-02-26",
-    "venue": "Smart Financial Centre"
    }
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "Fort Bend Symphony Orchestra and Chorus - Deck the Halls",
@@ -2305,8 +2260,13 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
+   {
+    "artist": "SHFL Xmas Party",
+    "date": "2026-12-20",
+    "venue": "Super Happy Fun Land"
+   },
    {
     "artist": "Jiggy Zaza",
     "date": "2027-01-23",
@@ -2318,34 +2278,24 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "SHFL Xmas Party",
-    "date": "2026-12-20",
-    "venue": "Super Happy Fun Land"
-   },
-   {
     "artist": "Jeffrey Lewis & The Voltage",
     "date": "2027-02-13",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Houston Krampus Krampage",
-    "date": "2026-12-05",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Manifesto",
-    "date": "2026-12-27",
     "venue": "Super Happy Fun Land"
    },
    {
     "artist": "Swamp Rock",
     "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Manifesto",
+    "date": "2026-12-27",
+    "venue": "Super Happy Fun Land"
    }
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "Venna",
@@ -2475,7 +2425,7 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "Jaelen Johnston (The Voice) Full Band Show",
@@ -2585,13 +2535,8 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
-   {
-    "artist": "Will To Live w/ By Any Means, The Burden and More",
-    "date": "2026-12-05",
-    "venue": "The End"
-   },
    {
     "artist": "Alborn, Silvertung and Alibis",
     "date": "2026-12-08",
@@ -2740,28 +2685,8 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
-   {
-    "artist": "Luba Dvorak",
-    "date": "2026-12-05",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "Travis Lance",
-    "date": "2026-12-05",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "Patty O\u2019Beers",
-    "date": "2026-12-05",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "Dom Francis",
-    "date": "2026-12-05",
-    "venue": "The Rustic"
-   },
    {
     "artist": "JB Barnett",
     "date": "2026-12-06",
@@ -2880,13 +2805,8 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
-   {
-    "artist": "D.R.I.",
-    "date": "2026-12-05",
-    "venue": "The Secret Group"
-   },
    {
     "artist": "A Skylit Drive",
     "date": "2026-12-06",
@@ -2910,11 +2830,6 @@
    {
     "artist": "Madds Buckley",
     "date": "2027-02-05",
-    "venue": "The Secret Group"
-   },
-   {
-    "artist": "D.R.I.",
-    "date": "2026-12-05",
     "venue": "The Secret Group"
    },
    {
@@ -2945,7 +2860,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
@@ -3085,7 +3000,7 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "Trapt",
@@ -3160,7 +3075,7 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "Bella White",
