@@ -2008,6 +2008,11 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
+    "artist": "Pug Johnson & Jessee Lee",
+    "date": "2027-03-09",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
     "artist": "Eliza Gilkyson",
     "date": "2027-03-11",
     "venue": "McGonigel's Mucky Duck"
@@ -2080,6 +2085,11 @@
    {
     "artist": "Goldpine",
     "date": "2027-05-13",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
+    "artist": "Terri Hendrix",
+    "date": "2027-05-15",
     "venue": "McGonigel's Mucky Duck"
    },
    {
@@ -2175,7 +2185,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "Billy Strings",
@@ -2236,6 +2246,16 @@
     "artist": "TOBYMAC with Jeremy Camp, Seph Schlueter & Katy Nichole",
     "date": "2027-02-12",
     "venue": "Smart Financial Centre"
+   },
+   {
+    "artist": "Romeo & Juliet in Concert",
+    "date": "2027-02-26",
+    "venue": "Smart Financial Centre"
+   },
+   {
+    "artist": "Yo-Yo Ma",
+    "date": "2027-03-06",
+    "venue": "Smart Financial Centre"
    }
   ]
  },
@@ -2263,6 +2283,11 @@
   "as_of": "2026-12-06",
   "shows": [
    {
+    "artist": "Black Punk Black Friday Listening Party",
+    "date": "2026-12-11",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "SHFL Xmas Party",
     "date": "2026-12-20",
     "venue": "Super Happy Fun Land"
@@ -2273,18 +2298,13 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Black Punk Black Friday Listening Party",
-    "date": "2026-12-11",
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
     "artist": "Jeffrey Lewis & The Voltage",
     "date": "2027-02-13",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
