@@ -394,6 +394,46 @@ def _jsonld_to_shows(nodes, src, ctx, skip_postponed=True):
 def fetch_jsonld(src, ctx):
     return _jsonld_to_shows(jsonld_events_from_html(fetch(src["url"])), src, ctx)
 
+def fetch_doseydoe(src, ctx):
+    # Dosey Doe's ticketing site used to embed per-event JSON-LD; by
+    # Dec 2026 the homepage carried only a business-profile block and
+    # rendered its shows as HTML blocks: an anchor div (id="showNNN"),
+    # an <h2> link to /shows/NNN carrying the artist name, then a bold
+    # "Weekday, Month D, YYYY H:MM PM" line. Try JSON-LD first (in
+    # case the site restores it), then pair each show block's name
+    # with the first date line that follows it.
+    page = fetch(src["url"])
+    shows = _jsonld_to_shows(jsonld_events_from_html(page), src, ctx)
+    if shows:
+        return shows
+    date_re = re.compile(
+        r"<strong>\s*(?:Monday|Tuesday|Wednesday|Thursday|Friday|"
+        r"Saturday|Sunday),\s*([A-Z][a-z]+)\s+(\d{1,2}),\s+(\d{4})",
+        re.I)
+    out = []
+    # Parse block by block (anchor div to next anchor div): some
+    # blocks carry no /shows/ link in the heading (private events,
+    # externally ticketed shows), and a single spanning regex would
+    # let those steal the next block's link and swallow it.
+    anchors = [m.start() for m in re.finditer(r'id="show\d+"', page)]
+    anchors.append(len(page))
+    for lo, hi in zip(anchors, anchors[1:]):
+        seg = page[lo:hi]
+        hm = re.search(r"<h2>(.*?)</h2>", seg, re.S | re.I)
+        dm = date_re.search(seg)
+        if not hm or not dm:
+            continue
+        name = clean_artist(hm.group(1))
+        if not name:
+            continue
+        d = parse_date_flex(
+            f"{dm.group(1)} {dm.group(2)}, {dm.group(3)}", ctx["tz"])
+        if isinstance(d, tuple):
+            d = resolve_yearless(d, ctx["today"])
+        if d:
+            out.append(ev(d, name, src["venue"]))
+    return out
+
 def fetch_prekindle(src, ctx):
     # Prekindle venue pages embed one big JSON-LD array of their events.
     shows = fetch_jsonld(src, ctx)
@@ -988,11 +1028,13 @@ STRATEGIES = {
     "do713": fetch_do713,
     "rustic": fetch_rustic,
     "rockinghtown": fetch_rockinghtown,
+    "doseydoe": fetch_doseydoe,
 }
 
 # Lower number wins when two sources list the same show — a venue's own
 # calendar beats a ticketing platform, which beats the Ticketmaster feed.
 PRIORITY = {"mcgonigels": 0, "tribe": 0, "squarespace": 0, "jsonld": 0,
+            "doseydoe": 0,
             "heights": 0, "squarespace_pages": 0, "shfl": 0,
             "warehouselive": 0, "rustic": 0,
             "html": 1, "whiteoak": 1, "thundertix": 1, "prekindle": 2,

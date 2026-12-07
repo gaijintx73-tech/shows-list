@@ -173,10 +173,10 @@ sources:
 
   - name: Dosey Doe Big Barn
     venue: Dosey Doe
-    type: jsonld
+    type: doseydoe
     url: https://doseydoetickets.com/
     filter_music: true
-    note: "Spring/The Woodlands fringe (suburban). Dinner listening room; calendar and tickets on its own ticketing site, which embeds machine-readable listings. Occasional comedy nights — music filtering on."
+    note: "Spring/The Woodlands fringe (suburban). Dinner listening room; calendar and tickets on its own ticketing site. The site dropped its per-event machine-readable listings in Dec 2026 and now renders shows as HTML blocks on the homepage — the doseydoe reader parses those (JSON-LD first if it returns). Occasional comedy nights — music filtering on."
 
   - name: Main Street Crossing
     venue: Main Street Crossing
