@@ -730,33 +730,8 @@
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-07",
   "shows": [
-   {
-    "artist": "Adam Hawley Christmas Tour",
-    "date": "2026-11-28",
-    "venue": "Dosey Doe"
-   },
-   {
-    "artist": "Cool Freddie E & the Crew",
-    "date": "2026-11-29",
-    "venue": "Dosey Doe"
-   },
-   {
-    "artist": "Texas Jazz Orchestra - Christmas",
-    "date": "2026-12-02",
-    "venue": "Dosey Doe"
-   },
-   {
-    "artist": "Neal McCoy & Band",
-    "date": "2026-12-03",
-    "venue": "Dosey Doe"
-   },
-   {
-    "artist": "Jason Cassidy",
-    "date": "2026-12-05",
-    "venue": "Dosey Doe"
-   },
    {
     "artist": "Bob Schneider",
     "date": "2026-12-08",
@@ -795,6 +770,11 @@
    {
     "artist": "Already Gone \u2013 Eagles Tribute Band",
     "date": "2026-12-19",
+    "venue": "Dosey Doe"
+   },
+   {
+    "artist": "Mercury Houston",
+    "date": "2026-12-20",
     "venue": "Dosey Doe"
    },
    {
@@ -888,6 +868,11 @@
     "venue": "Dosey Doe"
    },
    {
+    "artist": "Dolly & Country Legends",
+    "date": "2027-01-29",
+    "venue": "Dosey Doe"
+   },
+   {
     "artist": "Angelia Walker",
     "date": "2027-01-30",
     "venue": "Dosey Doe"
@@ -918,8 +903,18 @@
     "venue": "Dosey Doe"
    },
    {
+    "artist": "Luke Prater",
+    "date": "2027-02-20",
+    "venue": "Dosey Doe"
+   },
+   {
     "artist": "Sara Evans",
     "date": "2027-02-21",
+    "venue": "Dosey Doe"
+   },
+   {
+    "artist": "Diamond Rio",
+    "date": "2027-02-27",
     "venue": "Dosey Doe"
    },
    {
@@ -945,6 +940,11 @@
    {
     "artist": "1964 The Tribute",
     "date": "2027-03-13",
+    "venue": "Dosey Doe"
+   },
+   {
+    "artist": "Mercury Houston",
+    "date": "2027-03-14",
     "venue": "Dosey Doe"
    },
    {
@@ -995,6 +995,11 @@
    {
     "artist": "The Texas Tenors",
     "date": "2027-04-11",
+    "venue": "Dosey Doe"
+   },
+   {
+    "artist": "The Filthy Heathens",
+    "date": "2027-04-14",
     "venue": "Dosey Doe"
    },
    {
