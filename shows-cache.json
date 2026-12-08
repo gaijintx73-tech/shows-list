@@ -1,10 +1,10 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "shows": [
    {
-    "artist": "AJ Miller Band, Gold Standard Band, Tucker Club, LOud Buffalo, John Evens, Van Buchanan, Hight Meadow Drifters, Tommy The Snake man, Dead man's hand, Patrick Latham, Underwood,, Opie Hendrix, Judas Peach, Whitt-Ness, Honey Locust",
-    "date": "2026-12-06",
+    "artist": "Smashed Idols, Soul Fracture, The Rolling R's, Koby",
+    "date": "2026-12-11",
     "venue": "1810 Ojeman"
    }
   ]
@@ -163,8 +163,28 @@
     "venue": "BFE Rock Club"
    },
    {
+    "artist": "Stellar (An Incubus Experience), Zen (The Music of Bush), Evil Empire (Rage Against The Machine tribute), Unit Shifter (Nirvana tribute)",
+    "date": "2026-12-18",
+    "venue": "BFE Rock Club"
+   },
+   {
+    "artist": "Emo Night Houston - The Nightmare Before Christmas",
+    "date": "2026-12-19",
+    "venue": "BFE Rock Club"
+   },
+   {
     "artist": "The Return of Hold On Hollywood",
     "date": "2026-12-26",
+    "venue": "BFE Rock Club"
+   },
+   {
+    "artist": "Seek and Destroyerz (Metallica tribute), The Virulent (Megadeth tribute), One More Light (Linkin Park tribute), The Untouchables (Korn tribute), Fake It (Seether tribute)",
+    "date": "2027-01-29",
+    "venue": "BFE Rock Club"
+   },
+   {
+    "artist": "Killswitch Enraged (Killswitch Engage Tribute) Seek & Destroyerz (Metallica Tribute) Blind In Texas (WASP Tribute) Ace of Spades (Motorhead Tribute)",
+    "date": "2027-02-27",
     "venue": "BFE Rock Club"
    }
   ]
@@ -873,7 +893,7 @@
     "venue": "Dosey Doe"
    },
    {
-    "artist": "Angelia Walker",
+    "artist": "Bubba Westly",
     "date": "2027-01-30",
     "venue": "Dosey Doe"
    },
@@ -895,6 +915,11 @@
    {
     "artist": "Laci Kaye Booth",
     "date": "2027-02-12",
+    "venue": "Dosey Doe"
+   },
+   {
+    "artist": "Hayden Haddock",
+    "date": "2027-02-18",
     "venue": "Dosey Doe"
    },
    {
@@ -2170,7 +2195,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "shows": [
    {
     "artist": "Billy Strings",
@@ -2256,32 +2281,17 @@
     "artist": "The Nutcracker - Fri. Evening",
     "date": "2026-12-11",
     "venue": "Stafford Centre"
+   },
+   {
+    "artist": "The Nutcracker - Sat.",
+    "date": "2026-12-12",
+    "venue": "Stafford Centre"
    }
   ]
  },
  "Super Happy Fun Land": {
   "as_of": "2026-12-07",
   "shows": [
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "SHFL Xmas Party 3pm-6pm",
-    "date": "2026-12-20",
-    "venue": "Super Happy Fun Land"
-   },
    {
     "artist": "Black Punk Black Friday Listening Party",
     "date": "2026-12-11",
@@ -2295,6 +2305,26 @@
    {
     "artist": "Manifesto",
     "date": "2026-12-27",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "SHFL Xmas Party 3pm-6pm",
+    "date": "2026-12-20",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
    }
   ]
@@ -2513,6 +2543,11 @@
     "venue": "The Continental Club"
    },
    {
+    "artist": "Y'all Too: U2 Tribute",
+    "date": "2027-01-24",
+    "venue": "The Continental Club"
+   },
+   {
     "artist": "Tommy Stinson & English Teeth",
     "date": "2027-02-12",
     "venue": "The Continental Club"
@@ -2520,6 +2555,11 @@
    {
     "artist": "Ulrika Spacek straight from the UK",
     "date": "2027-03-06",
+    "venue": "The Continental Club"
+   },
+   {
+    "artist": "Beetle Thursday Returns",
+    "date": "2027-03-25",
     "venue": "The Continental Club"
    },
    {
@@ -3408,7 +3448,7 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "THE ELOVATERS \u2013 SHARK BELLY MOTEL TOUR w/ Twin Fin, Dylan Dylan Cotron",
+    "artist": "THE ELOVATERS \u2013 SHARK BELLY MOTEL TOUR w Twin Fin, Dylan Dylan Cotrone",
     "date": "2027-04-15",
     "venue": "White Oak Music Hall"
    },
