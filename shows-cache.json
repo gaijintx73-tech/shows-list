@@ -1,6 +1,6 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Smashed Idols, Soul Fracture, The Rolling R's, Koby",
@@ -10,7 +10,7 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "TYLA - THE A*POP WORLD TOUR",
@@ -140,7 +140,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "ATTIC",
@@ -150,7 +150,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "White Open Throttle Christmas Pre-Party",
@@ -190,7 +190,7 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Upon A Burning Body",
@@ -315,7 +315,7 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Smith & Myers",
@@ -373,6 +373,11 @@
     "venue": "Bayou Music Center"
    },
    {
+    "artist": "STARSET - t h e [r e v e l a t 1 0 n s] t 0 u r",
+    "date": "2027-04-19",
+    "venue": "Bayou Music Center"
+   },
+   {
     "artist": "SAINT LEVANT - AFANDI WORLD TOUR",
     "date": "2027-04-21",
     "venue": "Bayou Music Center"
@@ -400,7 +405,7 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "SIDEPIECE (18 and Over)",
@@ -495,13 +500,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
-   {
-    "artist": "Shawn Allen's Music Mixer & Jam",
-    "date": "2026-12-08",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Hill Country Revival",
     "date": "2026-12-09",
@@ -565,6 +565,11 @@
    {
     "artist": "Ellis Bullard\u2019s Honky Tonk Jamboree",
     "date": "2026-12-17",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "EZ Band Live at Dan Electro's",
+    "date": "2026-12-18",
     "venue": "Dan Electro's"
    },
    {
@@ -730,13 +735,8 @@
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
-   {
-    "artist": "Bob Schneider",
-    "date": "2026-12-08",
-    "venue": "Dosey Doe"
-   },
    {
     "artist": "Mike Ryan",
     "date": "2026-12-11",
@@ -1030,7 +1030,7 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Key Glock - Big5 Live!",
@@ -1288,6 +1288,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "nomi.: This Wolf May Cry Tour",
+    "date": "2027-03-18",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "Ayra Starr: Starrgirl World Tour",
     "date": "2027-03-18",
     "venue": "House of Blues"
@@ -1353,7 +1358,7 @@
     "venue": "House of Blues"
    },
    {
-    "artist": "Absolutely: Paracosm The Tour",
+    "artist": "Absolutely: Paracosm the Tour",
     "date": "2027-04-10",
     "venue": "House of Blues"
    },
@@ -1403,6 +1408,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "MOVEMENTS: HAPPIER NOW USA TOUR (2027)",
+    "date": "2027-05-10",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "Valery Meladze",
     "date": "2027-05-13",
     "venue": "House of Blues"
@@ -1413,19 +1423,34 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "Yacht Rock Revue: 20th Anniversary Tour",
+    "date": "2027-05-16",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "AVATAR: Across The Underworld",
     "date": "2027-05-20",
+    "venue": "House of Blues"
+   },
+   {
+    "artist": "Hippie Sabotage: High Off Revolution Tour 2027",
+    "date": "2027-05-27",
     "venue": "House of Blues"
    },
    {
     "artist": "NATANYA - MORE ATTITUDE TOUR",
     "date": "2027-05-28",
     "venue": "House of Blues"
+   },
+   {
+    "artist": "Caifanes",
+    "date": "2027-06-03",
+    "venue": "House of Blues"
    }
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Tracy Byrd",
@@ -1585,13 +1610,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
-   {
-    "artist": "Noise for Toys",
-    "date": "2026-12-08",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "with Private Party",
     "date": "2026-12-09",
@@ -2110,7 +2130,7 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
@@ -2165,7 +2185,7 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Carter Anderson",
@@ -2185,7 +2205,7 @@
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Mickey Avalon",
@@ -2195,7 +2215,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-06",
   "shows": [
    {
     "artist": "Billy Strings",
@@ -2270,7 +2290,7 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "2026 Empower Senior Citizens Resource Fair",
@@ -2290,21 +2310,11 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
-   {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
-    "venue": "Super Happy Fun Land"
-   },
    {
     "artist": "Swamp Rock",
     "date": "2027-01-10",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Black Punk Black Friday Listening Party",
-    "date": "2026-12-11",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2313,8 +2323,18 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "SHFL Xmas Party 3pm-6pm",
-    "date": "2026-12-20",
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Black Punk Black Friday Listening Party",
+    "date": "2026-12-11",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2323,14 +2343,14 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
+    "artist": "SHFL Xmas Party 3pm-6pm",
+    "date": "2026-12-20",
     "venue": "Super Happy Fun Land"
    }
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Venna",
@@ -2428,6 +2448,11 @@
     "venue": "The Bronze Peacock"
    },
    {
+    "artist": "nomi.: This Wolf May Cry Tour",
+    "date": "2027-03-18",
+    "venue": "The Bronze Peacock"
+   },
+   {
     "artist": "Gus Dapperton: 4 Dear Life Tour",
     "date": "2027-03-26",
     "venue": "The Bronze Peacock"
@@ -2448,7 +2473,7 @@
     "venue": "The Bronze Peacock"
    },
    {
-    "artist": "Absolutely: Paracosm The Tour",
+    "artist": "Absolutely: Paracosm the Tour",
     "date": "2027-04-10",
     "venue": "The Bronze Peacock"
    },
@@ -2465,13 +2490,8 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
-   {
-    "artist": "Jaelen Johnston (The Voice) Full Band Show",
-    "date": "2026-12-10",
-    "venue": "The Continental Club"
-   },
    {
     "artist": "Amy Winehouse Tribute with Allisen and the Wy's Guys",
     "date": "2026-12-11",
@@ -2590,13 +2610,8 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
-   {
-    "artist": "Alborn, Silvertung and Alibis",
-    "date": "2026-12-08",
-    "venue": "The End"
-   },
    {
     "artist": "TRAUMATIZATION// AUGMENT",
     "date": "2026-12-10",
@@ -2740,7 +2755,7 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Holiday Jams With Trent Minter",
@@ -2855,7 +2870,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Teenage Bottle Rocket",
@@ -2900,7 +2915,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
@@ -3040,7 +3055,7 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Club 1BD w/ Durand Bernarr",
@@ -3110,7 +3125,7 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "DJ Meredith Marks: YOU. CAN. DANCE. TOUR Season 7 Watch Party",
