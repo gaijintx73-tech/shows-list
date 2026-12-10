@@ -1,6 +1,6 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Smashed Idols, Soul Fracture, The Rolling R's, Koby",
@@ -10,7 +10,7 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "TYLA - THE A*POP WORLD TOUR",
@@ -45,6 +45,11 @@
    {
     "artist": "Alan Walker",
     "date": "2027-01-23",
+    "venue": "713 Music Hall"
+   },
+   {
+    "artist": "Chuyin: Rehabilitado Tour",
+    "date": "2027-02-18",
     "venue": "713 Music Hall"
    },
    {
@@ -140,7 +145,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "ATTIC",
@@ -150,7 +155,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "White Open Throttle Christmas Pre-Party",
@@ -190,7 +195,7 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Upon A Burning Body",
@@ -315,7 +320,7 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Smith & Myers",
@@ -405,7 +410,7 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "SIDEPIECE (18 and Over)",
@@ -500,13 +505,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
-   {
-    "artist": "Hill Country Revival",
-    "date": "2026-12-09",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Thursday Nights with Nether Hour + Louisiana Surf Department + St. Judas and the Black Hymns",
     "date": "2026-12-10",
@@ -885,7 +885,7 @@
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Mike Ryan",
@@ -1180,13 +1180,8 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
-   {
-    "artist": "Key Glock - Big5 Live!",
-    "date": "2026-12-09",
-    "venue": "House of Blues"
-   },
    {
     "artist": "Whitechapel - 20th Anniversary Tour",
     "date": "2026-12-13",
@@ -1413,6 +1408,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "Protect: Ball Hog For Life",
+    "date": "2027-03-07",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "David Kushner World Tour",
     "date": "2027-03-10",
     "venue": "House of Blues"
@@ -1518,6 +1518,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "Couch Dog",
+    "date": "2027-04-13",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "Black Violin: The Be Free Tour",
     "date": "2027-04-15",
     "venue": "House of Blues"
@@ -1600,7 +1605,7 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Tracy Byrd",
@@ -1760,13 +1765,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
-   {
-    "artist": "with Private Party",
-    "date": "2026-12-09",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Kevin Russell",
     "date": "2026-12-10",
@@ -2285,7 +2285,7 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
@@ -2340,7 +2340,7 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Carter Anderson",
@@ -2360,11 +2360,71 @@
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
+   {
+    "artist": "Tooloji - Ages",
+    "date": "2026-12-12",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "The Spazmatics - Ages",
+    "date": "2026-12-18",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "Double Vision- a tribute to Foreigner - Ages",
+    "date": "2027-01-02",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "Smile Empty Soul",
+    "date": "2027-01-13",
+    "venue": "Scout Bar"
+   },
    {
     "artist": "Mickey Avalon",
     "date": "2027-01-15",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "Alyson Chayns- a tribute to Alice In Chains - Ages",
+    "date": "2027-01-16",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "Vampires Everywhere",
+    "date": "2027-01-21",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "Emo Night Tour",
+    "date": "2027-01-29",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "Nightbird- a tribute to Fleetwood Mac & Stevie Nicks - Ages",
+    "date": "2027-01-30",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "He Is Legend, Maylene and the Sons of Disaster - Ages",
+    "date": "2027-02-16",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "Smells Like Nirvana - Ages",
+    "date": "2027-02-25",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "Diamante",
+    "date": "2027-02-28",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "Powerman 5000",
+    "date": "2027-05-15",
     "venue": "Scout Bar"
    }
   ]
@@ -2465,18 +2525,8 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
-   {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
-    "venue": "Super Happy Fun Land"
-   },
    {
     "artist": "Black Punk Black Friday Listening Party",
     "date": "2026-12-11",
@@ -2488,13 +2538,23 @@
     "venue": "Super Happy Fun Land"
    },
    {
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "Swamp Rock",
     "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2505,7 +2565,7 @@
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Venna",
@@ -2598,6 +2658,11 @@
     "venue": "The Bronze Peacock"
    },
    {
+    "artist": "Protect: Ball Hog For Life",
+    "date": "2027-03-07",
+    "venue": "The Bronze Peacock"
+   },
+   {
     "artist": "Katherine Li: I love you, or whatever Tour",
     "date": "2027-03-13",
     "venue": "The Bronze Peacock"
@@ -2633,6 +2698,11 @@
     "venue": "The Bronze Peacock"
    },
    {
+    "artist": "Couch Dog",
+    "date": "2027-04-13",
+    "venue": "The Bronze Peacock"
+   },
+   {
     "artist": "Yendry",
     "date": "2027-05-15",
     "venue": "The Bronze Peacock"
@@ -2645,7 +2715,7 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "A very HONKY Holiday",
@@ -2760,7 +2830,7 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "TRAUMATIZATION// AUGMENT",
@@ -2770,6 +2840,11 @@
    {
     "artist": "Dusty",
     "date": "2026-12-11",
+    "venue": "The End"
+   },
+   {
+    "artist": "The Westway w/ QYO Vadis, Static Slums and Envy Room",
+    "date": "2027-01-03",
     "venue": "The End"
    },
    {
@@ -2815,6 +2890,11 @@
    {
     "artist": "Haywire w/ Dark Thoughts and Gvllow",
     "date": "2027-03-04",
+    "venue": "The End"
+   },
+   {
+    "artist": "Labels w/ Los Kalaveras, Secret Plan and More",
+    "date": "2027-03-05",
     "venue": "The End"
    },
    {
@@ -2905,13 +2985,8 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
-   {
-    "artist": "Holiday Jams With Trent Minter",
-    "date": "2026-12-09",
-    "venue": "The Rustic"
-   },
    {
     "artist": "Patrick B Ray",
     "date": "2026-12-10",
@@ -3020,7 +3095,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Teenage Bottle Rocket",
@@ -3065,7 +3140,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
@@ -3205,7 +3280,7 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Club 1BD w/ Durand Bernarr",
@@ -3275,13 +3350,8 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
-   {
-    "artist": "DJ Meredith Marks: YOU. CAN. DANCE. TOUR Season 7 Watch Party",
-    "date": "2026-12-09",
-    "venue": "White Oak Music Hall"
-   },
    {
     "artist": "Scott Bradlee\u2019s Postmodern Jukebox \u2013 The Future Is Vintage World Tour",
     "date": "2026-12-13",
@@ -3508,12 +3578,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Radio Free Alice",
+    "artist": "Beach Bunny: Out of Office Tour",
     "date": "2027-03-05",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Beach Bunny: Out of Office Tour",
+    "artist": "Radio Free Alice",
     "date": "2027-03-05",
     "venue": "White Oak Music Hall"
    },
@@ -3548,12 +3618,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Twin Temple: Doomed Lovers Tour",
+    "artist": "Christopher ANTON w Route 101: Depeche Mode Tribute & Vertigo Blue TM",
     "date": "2027-03-13",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Christopher ANTON w Route 101: Depeche Mode Tribute & Vertigo Blue TM",
+    "artist": "Twin Temple: Doomed Lovers Tour",
     "date": "2027-03-13",
     "venue": "White Oak Music Hall"
    },
@@ -3728,12 +3798,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Hurray for the Riff Raff: Utopian Impulse Tour",
+    "artist": "DJ Shadow Celebrates 30 Years of Endtroducing",
     "date": "2027-05-07",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "DJ Shadow Celebrates 30 Years of Endtroducing",
+    "artist": "Hurray for the Riff Raff: Utopian Impulse Tour",
     "date": "2027-05-07",
     "venue": "White Oak Music Hall"
    },
