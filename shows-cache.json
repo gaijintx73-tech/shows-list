@@ -208,13 +208,28 @@
     "venue": "Bad Astronaut Brewing"
    },
    {
+    "artist": "2nd Saturday Art Market",
+    "date": "2026-12-12",
+    "venue": "Bad Astronaut Brewing"
+   },
+   {
     "artist": "Heartless Bastards \u2018All This Time\u2019 20th Anniversary",
     "date": "2026-12-12",
     "venue": "Bad Astronaut Brewing"
    },
    {
+    "artist": "School of Rock The Heights End Of Season Celebration",
+    "date": "2026-12-13",
+    "venue": "Bad Astronaut Brewing"
+   },
+   {
     "artist": "Wishy",
     "date": "2026-12-14",
+    "venue": "Bad Astronaut Brewing"
+   },
+   {
+    "artist": "Heavy Metal Market 3rd Anniversary",
+    "date": "2026-12-18",
     "venue": "Bad Astronaut Brewing"
    },
    {
@@ -708,6 +723,11 @@
     "venue": "Dan Electro's"
    },
    {
+    "artist": "JP and the Irish Goodbyes",
+    "date": "2027-01-09",
+    "venue": "Dan Electro's"
+   },
+   {
     "artist": "Houston Business Group Happy Hour",
     "date": "2027-01-11",
     "venue": "Dan Electro's"
@@ -1078,6 +1098,11 @@
     "venue": "Dosey Doe"
    },
    {
+    "artist": "Texas Jazz Orchestra",
+    "date": "2027-03-03",
+    "venue": "Dosey Doe"
+   },
+   {
     "artist": "Kyle Park",
     "date": "2027-03-05",
     "venue": "Dosey Doe"
@@ -1170,6 +1195,11 @@
    {
     "artist": "Patty Larkin",
     "date": "2027-05-06",
+    "venue": "Dosey Doe"
+   },
+   {
+    "artist": "Madam Radar",
+    "date": "2027-05-08",
     "venue": "Dosey Doe"
    },
    {
@@ -1993,6 +2023,11 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
+    "artist": "Guy Forsyth",
+    "date": "2027-01-23",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
     "artist": "Open Mic",
     "date": "2027-01-25",
     "venue": "McGonigel's Mucky Duck"
@@ -2034,6 +2069,11 @@
    },
    {
     "artist": "Ezra Charles Trio",
+    "date": "2027-01-30",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
+    "artist": "Phil Hamilton",
     "date": "2027-01-30",
     "venue": "McGonigel's Mucky Duck"
    },
@@ -2430,7 +2470,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "Silvestre Dangond",
@@ -2505,7 +2545,7 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "shows": [
    {
     "artist": "The Nutcracker - Fri. Evening",
@@ -2528,23 +2568,8 @@
   "as_of": "2026-12-10",
   "shows": [
    {
-    "artist": "Black Punk Black Friday Listening Party",
-    "date": "2026-12-11",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "SHFL Xmas Party 3pm-6pm",
-    "date": "2026-12-20",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
+    "artist": "Manifesto",
+    "date": "2026-12-27",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2553,13 +2578,28 @@
     "venue": "Super Happy Fun Land"
    },
    {
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "SHFL Xmas Party 3pm-6pm",
+    "date": "2026-12-20",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "Jiggy Zaza",
     "date": "2027-01-23",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Manifesto",
-    "date": "2026-12-27",
+    "artist": "Black Punk Black Friday Listening Party",
+    "date": "2026-12-11",
     "venue": "Super Happy Fun Land"
    }
   ]
@@ -2718,8 +2758,8 @@
   "as_of": "2026-12-10",
   "shows": [
    {
-    "artist": "A very HONKY Holiday",
-    "date": "2026-12-12",
+    "artist": "Jaelen Johnston (The Voice) Full Band Show",
+    "date": "2026-12-10",
     "venue": "The Continental Club"
    },
    {
@@ -2803,13 +2843,33 @@
     "venue": "The Continental Club"
    },
    {
+    "artist": "Max Gomez",
+    "date": "2027-02-26",
+    "venue": "The Continental Club"
+   },
+   {
+    "artist": "Another Run with special pals Jumprope",
+    "date": "2027-02-27",
+    "venue": "The Continental Club"
+   },
+   {
     "artist": "Ulrika Spacek straight from the UK",
     "date": "2027-03-06",
     "venue": "The Continental Club"
    },
    {
+    "artist": "Nicky Diamonds",
+    "date": "2027-03-18",
+    "venue": "The Continental Club"
+   },
+   {
     "artist": "Beetle Thursday Returns",
     "date": "2027-03-25",
+    "venue": "The Continental Club"
+   },
+   {
+    "artist": "Mitchell Ferguson",
+    "date": "2027-04-04",
     "venue": "The Continental Club"
    },
    {
@@ -3055,6 +3115,11 @@
    {
     "artist": "Eric Korb",
     "date": "2026-12-20",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Holiday Jams With Trent Minter",
+    "date": "2026-12-23",
     "venue": "The Rustic"
    },
    {
@@ -3448,18 +3513,23 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Gimme Gimme Disco",
+    "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
     "date": "2027-01-23",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
+    "artist": "Gimme Gimme Disco",
     "date": "2027-01-23",
     "venue": "White Oak Music Hall"
    },
    {
     "artist": "Jon Spencer",
     "date": "2027-01-29",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "SPIRIT POSSESSION",
+    "date": "2027-02-01",
     "venue": "White Oak Music Hall"
    },
    {
@@ -3543,7 +3613,7 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Heated Rivalry Night",
+    "artist": "HEATED DANCE PARTY: The Ultimate Rivalry Night",
     "date": "2027-02-27",
     "venue": "White Oak Music Hall"
    },
@@ -3578,12 +3648,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Beach Bunny: Out of Office Tour",
+    "artist": "Radio Free Alice",
     "date": "2027-03-05",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Radio Free Alice",
+    "artist": "Beach Bunny: Out of Office Tour",
     "date": "2027-03-05",
     "venue": "White Oak Music Hall"
    },
@@ -3653,22 +3723,22 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Earth To Eve",
-    "date": "2027-03-24",
-    "venue": "White Oak Music Hall"
-   },
-   {
     "artist": "Digable Planets",
     "date": "2027-03-24",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Noah Rinker",
-    "date": "2027-03-25",
+    "artist": "Earth To Eve",
+    "date": "2027-03-24",
     "venue": "White Oak Music Hall"
    },
    {
     "artist": "Cursive",
+    "date": "2027-03-25",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "Noah Rinker",
     "date": "2027-03-25",
     "venue": "White Oak Music Hall"
    },
@@ -3720,6 +3790,11 @@
    {
     "artist": "My New Band Believe",
     "date": "2027-04-10",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "mike watt + the missing men: static tour 2027",
+    "date": "2027-04-11",
     "venue": "White Oak Music Hall"
    },
    {
@@ -3788,12 +3863,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "FORAGER w/ Micah Edwards",
+    "artist": "Mass of the Fermenting Dregs",
     "date": "2027-05-06",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Mass of the Fermenting Dregs",
+    "artist": "FORAGER w/ Micah Edwards",
     "date": "2027-05-06",
     "venue": "White Oak Music Hall"
    },
