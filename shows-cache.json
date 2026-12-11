@@ -1,6 +1,6 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Smashed Idols, Soul Fracture, The Rolling R's, Koby",
@@ -10,13 +10,8 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
-   {
-    "artist": "TYLA - THE A*POP WORLD TOUR",
-    "date": "2026-12-10",
-    "venue": "713 Music Hall"
-   },
    {
     "artist": "Randy Rogers Band: Live in Concert",
     "date": "2026-12-11",
@@ -145,7 +140,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "ATTIC",
@@ -155,7 +150,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "White Open Throttle Christmas Pre-Party",
@@ -195,13 +190,8 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
-   {
-    "artist": "Upon A Burning Body",
-    "date": "2026-12-10",
-    "venue": "Bad Astronaut Brewing"
-   },
    {
     "artist": "Helstar and Night Cobra with Void Myth, Carver, & Tiny",
     "date": "2026-12-11",
@@ -335,7 +325,7 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Smith & Myers",
@@ -425,11 +415,16 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "SIDEPIECE (18 and Over)",
     "date": "2026-12-11",
+    "venue": "DUCTWORK"
+   },
+   {
+    "artist": "Wooli - Ages",
+    "date": "2026-12-12",
     "venue": "DUCTWORK"
    },
    {
@@ -498,8 +493,43 @@
     "venue": "DUCTWORK"
    },
    {
+    "artist": "Westend - Ages",
+    "date": "2027-02-19",
+    "venue": "DUCTWORK"
+   },
+   {
+    "artist": "Levity - Ages",
+    "date": "2027-02-20",
+    "venue": "DUCTWORK"
+   },
+   {
+    "artist": "Lil Texas - Ages",
+    "date": "2027-03-05",
+    "venue": "DUCTWORK"
+   },
+   {
+    "artist": "Loud Luxury - Ages",
+    "date": "2027-03-06",
+    "venue": "DUCTWORK"
+   },
+   {
     "artist": "Mersiv - Ages",
     "date": "2027-03-12",
+    "venue": "DUCTWORK"
+   },
+   {
+    "artist": "Paul Van Dyk + Aly & Fila - Ages",
+    "date": "2027-03-13",
+    "venue": "DUCTWORK"
+   },
+   {
+    "artist": "Level Up - Ages",
+    "date": "2027-03-18",
+    "venue": "DUCTWORK"
+   },
+   {
+    "artist": "Matroda - Ages",
+    "date": "2027-03-20",
     "venue": "DUCTWORK"
    },
    {
@@ -520,13 +550,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
-   {
-    "artist": "Thursday Nights with Nether Hour + Louisiana Surf Department + St. Judas and the Black Hymns",
-    "date": "2026-12-10",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "CLFA Happy Meowr",
     "date": "2026-12-11",
@@ -905,7 +930,7 @@
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Mike Ryan",
@@ -1210,7 +1235,7 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Whitechapel - 20th Anniversary Tour",
@@ -1635,7 +1660,7 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Tracy Byrd",
@@ -1795,18 +1820,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
-   {
-    "artist": "Kevin Russell",
-    "date": "2026-12-10",
-    "venue": "McGonigel's Mucky Duck"
-   },
-   {
-    "artist": "Kevin Russell",
-    "date": "2026-12-10",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Ian Moore",
     "date": "2026-12-11",
@@ -2325,7 +2340,7 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
@@ -2380,7 +2395,7 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Carter Anderson",
@@ -2400,7 +2415,7 @@
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Tooloji - Ages",
@@ -2470,7 +2485,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Silvestre Dangond",
@@ -2545,7 +2560,7 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "The Nutcracker - Fri. Evening",
@@ -2556,17 +2571,27 @@
     "artist": "The Nutcracker - Sat.",
     "date": "2026-12-12",
     "venue": "Stafford Centre"
-   },
-   {
-    "artist": "The Nutcracker - Sat. Evening",
-    "date": "2026-12-12",
-    "venue": "Stafford Centre"
    }
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
+   {
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Black Punk Black Friday Listening Party",
+    "date": "2026-12-11",
+    "venue": "Super Happy Fun Land"
+   },
    {
     "artist": "Manifesto",
     "date": "2026-12-27",
@@ -2586,26 +2611,11 @@
     "artist": "SHFL Xmas Party 3pm-6pm",
     "date": "2026-12-20",
     "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Black Punk Black Friday Listening Party",
-    "date": "2026-12-11",
-    "venue": "Super Happy Fun Land"
    }
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Venna",
@@ -2755,13 +2765,8 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
-   {
-    "artist": "Jaelen Johnston (The Voice) Full Band Show",
-    "date": "2026-12-10",
-    "venue": "The Continental Club"
-   },
    {
     "artist": "Deeds Not Words Benefit Show for the Texas Advocacy Project",
     "date": "2026-12-13",
@@ -2890,13 +2895,8 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
-   {
-    "artist": "TRAUMATIZATION// AUGMENT",
-    "date": "2026-12-10",
-    "venue": "The End"
-   },
    {
     "artist": "Dusty",
     "date": "2026-12-11",
@@ -3045,13 +3045,8 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
-   {
-    "artist": "Patrick B Ray",
-    "date": "2026-12-10",
-    "venue": "The Rustic"
-   },
    {
     "artist": "Jes Schneider",
     "date": "2026-12-12",
@@ -3160,7 +3155,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Teenage Bottle Rocket",
@@ -3205,7 +3200,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
@@ -3345,13 +3340,8 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
-   {
-    "artist": "Club 1BD w/ Durand Bernarr",
-    "date": "2026-12-10",
-    "venue": "Warehouse Live Midtown"
-   },
    {
     "artist": "Rave Jesus",
     "date": "2026-12-11",
@@ -3415,7 +3405,7 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Scott Bradlee\u2019s Postmodern Jukebox \u2013 The Future Is Vintage World Tour",
