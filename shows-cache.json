@@ -258,6 +258,11 @@
     "venue": "Bad Astronaut Brewing"
    },
    {
+    "artist": "Cumbia Karaoke",
+    "date": "2026-12-30",
+    "venue": "Bad Astronaut Brewing"
+   },
+   {
     "artist": "Gio Chamba Live in Houston w / Cucucuy",
     "date": "2027-01-02",
     "venue": "Bad Astronaut Brewing"
@@ -270,6 +275,11 @@
    {
     "artist": "Kody West",
     "date": "2027-01-23",
+    "venue": "Bad Astronaut Brewing"
+   },
+   {
+    "artist": "Oh, Sleeper w / NYGMA",
+    "date": "2027-01-27",
     "venue": "Bad Astronaut Brewing"
    },
    {
@@ -290,6 +300,11 @@
    {
     "artist": "Willi Carlisle",
     "date": "2027-02-24",
+    "venue": "Bad Astronaut Brewing"
+   },
+   {
+    "artist": "Invest In Houston: Real Estate Investor Meetup",
+    "date": "2027-02-25",
     "venue": "Bad Astronaut Brewing"
    },
    {
@@ -553,11 +568,6 @@
   "as_of": "2026-12-11",
   "shows": [
    {
-    "artist": "CLFA Happy Meowr",
-    "date": "2026-12-11",
-    "venue": "Dan Electro's"
-   },
-   {
     "artist": "Ryan Adam Wells Christmas Show",
     "date": "2026-12-12",
     "venue": "Dan Electro's"
@@ -600,6 +610,11 @@
    {
     "artist": "Synergy One Lending Happy Hour",
     "date": "2026-12-16",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "CLFA Happy Meowr",
+    "date": "2026-12-17",
     "venue": "Dan Electro's"
    },
    {
@@ -926,17 +941,17 @@
     "artist": "Synergy One Lending Happy Hour",
     "date": "2027-02-17",
     "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Hot 8 Brass Band 30th Anniversary Tour",
+    "date": "2027-02-18",
+    "venue": "Dan Electro's"
    }
   ]
  },
  "Dosey Doe Big Barn": {
   "as_of": "2026-12-11",
   "shows": [
-   {
-    "artist": "Mike Ryan",
-    "date": "2026-12-11",
-    "venue": "Dosey Doe"
-   },
    {
     "artist": "Texas Flood",
     "date": "2026-12-13",
@@ -1195,6 +1210,11 @@
    {
     "artist": "Girl Named Tom",
     "date": "2027-04-09",
+    "venue": "Dosey Doe"
+   },
+   {
+    "artist": "Ward Davis",
+    "date": "2027-04-10",
     "venue": "Dosey Doe"
    },
    {
@@ -2398,11 +2418,6 @@
   "as_of": "2026-12-11",
   "shows": [
    {
-    "artist": "Carter Anderson",
-    "date": "2026-12-11",
-    "venue": "Rudyard's"
-   },
-   {
     "artist": "Shafi Hossain",
     "date": "2026-12-18",
     "venue": "Rudyard's"
@@ -2410,6 +2425,11 @@
    {
     "artist": "Shafi Hossain",
     "date": "2026-12-18",
+    "venue": "Rudyard's"
+   },
+   {
+    "artist": "Shafi Hossain",
+    "date": "2026-12-19",
     "venue": "Rudyard's"
    }
   ]
@@ -2485,7 +2505,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-11",
   "shows": [
    {
     "artist": "Silvestre Dangond",
@@ -2571,6 +2591,11 @@
     "artist": "The Nutcracker - Sat.",
     "date": "2026-12-12",
     "venue": "Stafford Centre"
+   },
+   {
+    "artist": "The Nutcracker - Sat. Evening",
+    "date": "2026-12-12",
+    "venue": "Stafford Centre"
    }
   ]
  },
@@ -2578,8 +2603,8 @@
   "as_of": "2026-12-11",
   "shows": [
    {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
+    "artist": "SHFL Xmas Party 3pm-6pm",
+    "date": "2026-12-20",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2598,8 +2623,8 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2608,8 +2633,8 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "SHFL Xmas Party 3pm-6pm",
-    "date": "2026-12-20",
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
    }
   ]
@@ -2768,8 +2793,8 @@
   "as_of": "2026-12-11",
   "shows": [
    {
-    "artist": "Deeds Not Words Benefit Show for the Texas Advocacy Project",
-    "date": "2026-12-13",
+    "artist": "Amy Winehouse Tribute with Allisen and the Wy's Guys",
+    "date": "2026-12-11",
     "venue": "The Continental Club"
    },
    {
@@ -3148,8 +3173,438 @@
     "venue": "The Rustic"
    },
    {
+    "artist": "Chris Hughes",
+    "date": "2027-01-01",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Shayne Porter",
+    "date": "2027-01-01",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "JB Barnett",
+    "date": "2027-01-02",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Krista Gene",
+    "date": "2027-01-02",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Jeremiah Jaymes",
+    "date": "2027-01-02",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Nick Gaitan",
+    "date": "2027-01-02",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Gary Kyle",
+    "date": "2027-01-03",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Andy Mac",
+    "date": "2027-01-03",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Joseph Rauma",
+    "date": "2027-01-06",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Ryan Pinnick",
+    "date": "2027-01-07",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Nathan Quick",
+    "date": "2027-01-08",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Austin Tellez",
+    "date": "2027-01-08",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Paige Lewis",
+    "date": "2027-01-09",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Joseph Crump",
+    "date": "2027-01-09",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Wine After Midnight",
+    "date": "2027-01-09",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Max Burgess",
+    "date": "2027-01-09",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Chris Lively",
+    "date": "2027-01-10",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "AJ Santana",
+    "date": "2027-01-10",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Heather Rayleen",
+    "date": "2027-01-13",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Susan Hickman",
+    "date": "2027-01-14",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Matt Chauvin",
+    "date": "2027-01-15",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Eric Korb",
+    "date": "2027-01-15",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Jeremy Parsons",
+    "date": "2027-01-16",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Randy Lee Holland",
+    "date": "2027-01-16",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Elizabeth Keyes",
+    "date": "2027-01-16",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Ralphie & The Rc\u2019S",
+    "date": "2027-01-16",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Stacey Steele",
+    "date": "2027-01-17",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Reybeth",
+    "date": "2027-01-17",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Chad Ware",
+    "date": "2027-01-20",
+    "venue": "The Rustic"
+   },
+   {
     "artist": "Aniston Pate",
     "date": "2027-01-21",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "William James",
+    "date": "2027-01-22",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Ryan Adam Wells",
+    "date": "2027-01-22",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Patty O\u2019Beers",
+    "date": "2027-01-23",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "JP Lee",
+    "date": "2027-01-23",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Phillip Craig",
+    "date": "2027-01-23",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Chris Castaneda",
+    "date": "2027-01-23",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Jerry Almaraz",
+    "date": "2027-01-24",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Daniel Foisie",
+    "date": "2027-01-28",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Brian Sacco",
+    "date": "2027-01-29",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Luke Lafleur",
+    "date": "2027-01-29",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Mark Zeus",
+    "date": "2027-01-30",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Luba Dvorak",
+    "date": "2027-01-30",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Alejandro Miramontes",
+    "date": "2027-01-30",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Ryem The Duo",
+    "date": "2027-02-04",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Chisholm Ward",
+    "date": "2027-02-05",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Jes Schneider",
+    "date": "2027-02-07",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Andy Mac",
+    "date": "2027-02-07",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Joseph Rauma",
+    "date": "2027-02-10",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Ryan Pinnick",
+    "date": "2027-02-11",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Heather Rayleen",
+    "date": "2027-02-12",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Jeremiah Jaymes",
+    "date": "2027-02-13",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Joseph Crump",
+    "date": "2027-02-13",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Patty O\u2019Beers",
+    "date": "2027-02-13",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Delaney Ann",
+    "date": "2027-02-13",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Gary Kyle",
+    "date": "2027-02-14",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Eric Korb",
+    "date": "2027-02-14",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Chris Lively",
+    "date": "2027-02-17",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Nathan Quick",
+    "date": "2027-02-18",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Krista Gene",
+    "date": "2027-02-20",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Drew Mcwilliams",
+    "date": "2027-02-20",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Nick Gaitan",
+    "date": "2027-02-20",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Kagen Keltz",
+    "date": "2027-02-20",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Matt Chauvin",
+    "date": "2027-02-21",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Brian Sacco",
+    "date": "2027-02-21",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Shayne Porter",
+    "date": "2027-02-25",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Luke Lafleur",
+    "date": "2027-02-26",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Zachary Burnett",
+    "date": "2027-02-26",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Wine After Midnight",
+    "date": "2027-02-27",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "AJ Santana",
+    "date": "2027-02-27",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Phillip Craig",
+    "date": "2027-02-27",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Max Burgess",
+    "date": "2027-02-27",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Paige Lewis",
+    "date": "2027-02-28",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Joey O\u2019Leary",
+    "date": "2027-02-28",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Stacey Steele",
+    "date": "2027-03-03",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Ryem The Duo",
+    "date": "2027-03-04",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Reybeth",
+    "date": "2027-03-05",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Alejandro Miramontes",
+    "date": "2027-03-05",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Susan Hickman",
+    "date": "2027-03-06",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Randy Lee Holland",
+    "date": "2027-03-06",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Ryan Adam Wells",
+    "date": "2027-03-06",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Luba Dvorak",
+    "date": "2027-03-06",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Travis Lance",
+    "date": "2027-03-07",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Chad Ware",
+    "date": "2027-03-10",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Daniel Foisie",
+    "date": "2027-03-11",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "JP Lee",
+    "date": "2027-03-12",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Jeremiah Jaymes",
+    "date": "2027-03-14",
+    "venue": "The Rustic"
+   },
+   {
+    "artist": "Mark Zeus",
+    "date": "2027-03-14",
     "venue": "The Rustic"
    }
   ]
@@ -3503,18 +3958,23 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
+    "artist": "Gimme Gimme Disco",
     "date": "2027-01-23",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Gimme Gimme Disco",
+    "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
     "date": "2027-01-23",
     "venue": "White Oak Music Hall"
    },
    {
     "artist": "Jon Spencer",
     "date": "2027-01-29",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "AVA RENN",
+    "date": "2027-01-30",
     "venue": "White Oak Music Hall"
    },
    {
@@ -3568,12 +4028,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Forrest Nolan: Indie Movie Soundtrack Live",
+    "artist": "Johnnie Guilbert",
     "date": "2027-02-21",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Johnnie Guilbert",
+    "artist": "Forrest Nolan: Indie Movie Soundtrack Live",
     "date": "2027-02-21",
     "venue": "White Oak Music Hall"
    },
@@ -3638,12 +4098,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Radio Free Alice",
+    "artist": "Beach Bunny: Out of Office Tour",
     "date": "2027-03-05",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Beach Bunny: Out of Office Tour",
+    "artist": "Radio Free Alice",
     "date": "2027-03-05",
     "venue": "White Oak Music Hall"
    },
@@ -3678,12 +4138,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Christopher ANTON w Route 101: Depeche Mode Tribute & Vertigo Blue TM",
+    "artist": "Twin Temple: Doomed Lovers Tour",
     "date": "2027-03-13",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Twin Temple: Doomed Lovers Tour",
+    "artist": "Christopher ANTON w Route 101: Depeche Mode Tribute & Vertigo Blue TM",
     "date": "2027-03-13",
     "venue": "White Oak Music Hall"
    },
@@ -3713,22 +4173,22 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Digable Planets",
-    "date": "2027-03-24",
-    "venue": "White Oak Music Hall"
-   },
-   {
     "artist": "Earth To Eve",
     "date": "2027-03-24",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Cursive",
-    "date": "2027-03-25",
+    "artist": "Digable Planets",
+    "date": "2027-03-24",
     "venue": "White Oak Music Hall"
    },
    {
     "artist": "Noah Rinker",
+    "date": "2027-03-25",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "Cursive",
     "date": "2027-03-25",
     "venue": "White Oak Music Hall"
    },
@@ -3793,6 +4253,11 @@
     "venue": "White Oak Music Hall"
    },
    {
+    "artist": "Doom Gong",
+    "date": "2027-04-14",
+    "venue": "White Oak Music Hall"
+   },
+   {
     "artist": "THE ELOVATERS \u2013 SHARK BELLY MOTEL TOUR w Twin Fin, Dylan Dylan Cotrone",
     "date": "2027-04-15",
     "venue": "White Oak Music Hall"
@@ -3823,12 +4288,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Akriila",
+    "artist": "Terrian \u2013 Mad Big World Tour",
     "date": "2027-04-24",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Terrian \u2013 Mad Big World Tour",
+    "artist": "Akriila",
     "date": "2027-04-24",
     "venue": "White Oak Music Hall"
    },
