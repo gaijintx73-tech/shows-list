@@ -10,13 +10,8 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Randy Rogers Band: Live in Concert",
-    "date": "2026-12-11",
-    "venue": "713 Music Hall"
-   },
    {
     "artist": "David Bisbal - Tour Eternos 2026",
     "date": "2026-12-13",
@@ -140,7 +135,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
     "artist": "ATTIC",
@@ -150,13 +145,8 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "White Open Throttle Christmas Pre-Party",
-    "date": "2026-12-11",
-    "venue": "BFE Rock Club"
-   },
    {
     "artist": "18th Annual White Open Throttle Christmas Toys For Tots Benefit",
     "date": "2026-12-12",
@@ -190,13 +180,8 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Helstar and Night Cobra with Void Myth, Carver, & Tiny",
-    "date": "2026-12-11",
-    "venue": "Bad Astronaut Brewing"
-   },
    {
     "artist": "2nd Saturday Art Market",
     "date": "2026-12-12",
@@ -340,7 +325,7 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
     "artist": "Smith & Myers",
@@ -426,17 +411,17 @@
     "artist": "Dylan Gossett - The Ramblin' Tour 2027",
     "date": "2027-05-14",
     "venue": "Bayou Music Center"
+   },
+   {
+    "artist": "FKJ - TYBER TOUR",
+    "date": "2027-06-11",
+    "venue": "Bayou Music Center"
    }
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "SIDEPIECE (18 and Over)",
-    "date": "2026-12-11",
-    "venue": "DUCTWORK"
-   },
    {
     "artist": "Wooli - Ages",
     "date": "2026-12-12",
@@ -565,7 +550,7 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
     "artist": "Ryan Adam Wells Christmas Show",
@@ -946,11 +931,16 @@
     "artist": "Hot 8 Brass Band 30th Anniversary Tour",
     "date": "2027-02-18",
     "venue": "Dan Electro's"
+   },
+   {
+    "artist": "The Sweet Lillies",
+    "date": "2027-02-21",
+    "venue": "Dan Electro's"
    }
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
     "artist": "Texas Flood",
@@ -1255,7 +1245,7 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
     "artist": "Whitechapel - 20th Anniversary Tour",
@@ -1513,7 +1503,7 @@
     "venue": "House of Blues"
    },
    {
-    "artist": "nomi.: This Wolf May Cry Tour",
+    "artist": "nomi.: this wolf may cry tour",
     "date": "2027-03-18",
     "venue": "House of Blues"
    },
@@ -1680,13 +1670,8 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Tracy Byrd",
-    "date": "2026-12-11",
-    "venue": "Houston Arena Theatre"
-   },
    {
     "artist": "Chuy Vega, Los Impostores y El Compa M",
     "date": "2026-12-13",
@@ -1840,18 +1825,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Ian Moore",
-    "date": "2026-12-11",
-    "venue": "McGonigel's Mucky Duck"
-   },
-   {
-    "artist": "Ian Moore",
-    "date": "2026-12-11",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Pat Byrne",
     "date": "2026-12-12",
@@ -2360,13 +2335,8 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
-    "date": "2026-12-11",
-    "venue": "Numbers"
-   },
    {
     "artist": "Disco 300 w/ DJ JD Arnold!",
     "date": "2026-12-12",
@@ -2415,7 +2385,7 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
     "artist": "Shafi Hossain",
@@ -2431,11 +2401,16 @@
     "artist": "Shafi Hossain",
     "date": "2026-12-19",
     "venue": "Rudyard's"
+   },
+   {
+    "artist": "Shafi Hossain",
+    "date": "2026-12-19",
+    "venue": "Rudyard's"
    }
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
     "artist": "Tooloji - Ages",
@@ -2505,7 +2480,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-09",
   "shows": [
    {
     "artist": "Silvestre Dangond",
@@ -2580,13 +2555,8 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "The Nutcracker - Fri. Evening",
-    "date": "2026-12-11",
-    "venue": "Stafford Centre"
-   },
    {
     "artist": "The Nutcracker - Sat.",
     "date": "2026-12-12",
@@ -2600,7 +2570,7 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
     "artist": "SHFL Xmas Party 3pm-6pm",
@@ -2613,21 +2583,6 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Black Punk Black Friday Listening Party",
-    "date": "2026-12-11",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Manifesto",
-    "date": "2026-12-27",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
-    "venue": "Super Happy Fun Land"
-   },
-   {
     "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
     "date": "2027-01-02",
     "venue": "Super Happy Fun Land"
@@ -2636,11 +2591,21 @@
     "artist": "Jeffrey Lewis & The Voltage",
     "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Manifesto",
+    "date": "2026-12-27",
+    "venue": "Super Happy Fun Land"
    }
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
     "artist": "Venna",
@@ -2743,7 +2708,7 @@
     "venue": "The Bronze Peacock"
    },
    {
-    "artist": "nomi.: This Wolf May Cry Tour",
+    "artist": "nomi.: this wolf may cry tour",
     "date": "2027-03-18",
     "venue": "The Bronze Peacock"
    },
@@ -2790,13 +2755,8 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Amy Winehouse Tribute with Allisen and the Wy's Guys",
-    "date": "2026-12-11",
-    "venue": "The Continental Club"
-   },
    {
     "artist": "Brazilian Night \u2013 Houston",
     "date": "2026-12-18",
@@ -2920,13 +2880,8 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Dusty",
-    "date": "2026-12-11",
-    "venue": "The End"
-   },
    {
     "artist": "The Westway w/ QYO Vadis, Static Slums and Envy Room",
     "date": "2027-01-03",
@@ -3070,7 +3025,7 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
     "artist": "Jes Schneider",
@@ -3610,13 +3565,8 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Teenage Bottle Rocket",
-    "date": "2026-12-11",
-    "venue": "The Secret Group"
-   },
    {
     "artist": "As Cities Burn",
     "date": "2027-01-15",
@@ -3630,11 +3580,6 @@
    {
     "artist": "Madds Buckley",
     "date": "2027-02-05",
-    "venue": "The Secret Group"
-   },
-   {
-    "artist": "Teenage Bottle Rocket",
-    "date": "2026-12-11",
     "venue": "The Secret Group"
    },
    {
@@ -3655,28 +3600,8 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
-    "date": "2026-12-11",
-    "venue": "Toyota Center"
-   },
-   {
-    "artist": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
-    "date": "2026-12-11",
-    "venue": "Toyota Center"
-   },
-   {
-    "artist": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
-    "date": "2026-12-11",
-    "venue": "Toyota Center"
-   },
-   {
-    "artist": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
-    "date": "2026-12-11",
-    "venue": "Toyota Center"
-   },
    {
     "artist": "Andrea Bocelli",
     "date": "2027-02-07",
@@ -3738,6 +3663,11 @@
     "venue": "Toyota Center"
    },
    {
+    "artist": "Lituation Tour",
+    "date": "2027-04-10",
+    "venue": "Toyota Center"
+   },
+   {
     "artist": "Calvin Harris - North America Tour",
     "date": "2027-04-23",
     "venue": "Toyota Center"
@@ -3795,13 +3725,8 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Rave Jesus",
-    "date": "2026-12-11",
-    "venue": "Warehouse Live Midtown"
-   },
    {
     "artist": "PLAYGRND SERIES HOUSTON (21 and Over)",
     "date": "2026-12-12",
@@ -3860,7 +3785,7 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
     "artist": "Scott Bradlee\u2019s Postmodern Jukebox \u2013 The Future Is Vintage World Tour",
