@@ -1,10 +1,10 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "shows": [
    {
-    "artist": "Smashed Idols, Soul Fracture, The Rolling R's, Koby",
-    "date": "2026-12-11",
+    "artist": "Limb Exchange, Eden Is Waiting, A Call For Blood, April Left With Silence",
+    "date": "2026-12-12",
     "venue": "1810 Ojeman"
    }
   ]
@@ -182,11 +182,6 @@
  "Bad Astronaut Brewing": {
   "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "2nd Saturday Art Market",
-    "date": "2026-12-12",
-    "venue": "Bad Astronaut Brewing"
-   },
    {
     "artist": "Heartless Bastards \u2018All This Time\u2019 20th Anniversary",
     "date": "2026-12-12",
@@ -552,11 +547,6 @@
  "Dan Electro's Guitar Bar": {
   "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Ryan Adam Wells Christmas Show",
-    "date": "2026-12-12",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Dan Electros 38th Anniversary Party",
     "date": "2026-12-12",
@@ -935,6 +925,11 @@
    {
     "artist": "The Sweet Lillies",
     "date": "2027-02-21",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Boomtown Brass Band",
+    "date": "2027-02-22",
     "venue": "Dan Electro's"
    }
   ]
@@ -2480,13 +2475,8 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-12",
   "shows": [
-   {
-    "artist": "Silvestre Dangond",
-    "date": "2026-12-11",
-    "venue": "Smart Financial Centre"
-   },
    {
     "artist": "NieR:Orchestra Concert",
     "date": "2026-12-19",
@@ -2566,6 +2556,11 @@
     "artist": "The Nutcracker - Sat. Evening",
     "date": "2026-12-12",
     "venue": "Stafford Centre"
+   },
+   {
+    "artist": "The Nutcracker - Sun.",
+    "date": "2026-12-13",
+    "venue": "Stafford Centre"
    }
   ]
  },
@@ -2573,8 +2568,8 @@
   "as_of": "2026-12-12",
   "shows": [
    {
-    "artist": "SHFL Xmas Party 3pm-6pm",
-    "date": "2026-12-20",
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2588,13 +2583,13 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
+    "artist": "SHFL Xmas Party 3pm-6pm",
+    "date": "2026-12-20",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2758,6 +2753,11 @@
   "as_of": "2026-12-12",
   "shows": [
    {
+    "artist": "A very HONKY Holiday",
+    "date": "2026-12-12",
+    "venue": "The Continental Club"
+   },
+   {
     "artist": "Brazilian Night \u2013 Houston",
     "date": "2026-12-18",
     "venue": "The Continental Club"
@@ -2903,6 +2903,16 @@
     "venue": "The End"
    },
    {
+    "artist": "Wes Hoffman and Friends \u2013 Long Live The Lights at The End",
+    "date": "2027-01-17",
+    "venue": "The End"
+   },
+   {
+    "artist": "The Last Starfighter at The End",
+    "date": "2027-01-23",
+    "venue": "The End"
+   },
+   {
     "artist": "Cash For Vices w/ Dirty Kid Schmely, Scuba ans Sarah Ybarra",
     "date": "2027-01-29",
     "venue": "The End"
@@ -2925,6 +2935,11 @@
    {
     "artist": "Beyond Creation and Decrepit Birth",
     "date": "2027-02-26",
+    "venue": "The End"
+   },
+   {
+    "artist": "Lyric Noel",
+    "date": "2027-02-27",
     "venue": "The End"
    },
    {
