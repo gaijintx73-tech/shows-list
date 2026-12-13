@@ -10,7 +10,7 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "David Bisbal - Tour Eternos 2026",
@@ -135,7 +135,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "ATTIC",
@@ -145,13 +145,8 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
-   {
-    "artist": "18th Annual White Open Throttle Christmas Toys For Tots Benefit",
-    "date": "2026-12-12",
-    "venue": "BFE Rock Club"
-   },
    {
     "artist": "Stellar (An Incubus Experience), Zen (The Music of Bush), Evil Empire (Rage Against The Machine tribute), Unit Shifter (Nirvana tribute)",
     "date": "2026-12-18",
@@ -180,13 +175,8 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
-   {
-    "artist": "Heartless Bastards \u2018All This Time\u2019 20th Anniversary",
-    "date": "2026-12-12",
-    "venue": "Bad Astronaut Brewing"
-   },
    {
     "artist": "School of Rock The Heights End Of Season Celebration",
     "date": "2026-12-13",
@@ -320,7 +310,7 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "Smith & Myers",
@@ -415,13 +405,8 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
-   {
-    "artist": "Wooli - Ages",
-    "date": "2026-12-12",
-    "venue": "DUCTWORK"
-   },
    {
     "artist": "NGHTMRE (18 and Over)",
     "date": "2026-12-18",
@@ -545,13 +530,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
-   {
-    "artist": "Dan Electros 38th Anniversary Party",
-    "date": "2026-12-12",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Robert Hartye Band",
     "date": "2026-12-13",
@@ -931,11 +911,16 @@
     "artist": "Boomtown Brass Band",
     "date": "2027-02-22",
     "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Karaoke Mondays",
+    "date": "2027-02-22",
+    "venue": "Dan Electro's"
    }
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "Texas Flood",
@@ -1240,7 +1225,7 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "Whitechapel - 20th Anniversary Tour",
@@ -1623,6 +1608,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "LA SANTA CECILIA - AMAR Y VIVIR - X YEARS",
+    "date": "2027-05-06",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "MOVEMENTS: HAPPIER NOW USA TOUR (2027)",
     "date": "2027-05-10",
     "venue": "House of Blues"
@@ -1665,7 +1655,7 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "Chuy Vega, Los Impostores y El Compa M",
@@ -1820,18 +1810,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
-   {
-    "artist": "Pat Byrne",
-    "date": "2026-12-12",
-    "venue": "McGonigel's Mucky Duck"
-   },
-   {
-    "artist": "Rob Baird",
-    "date": "2026-12-12",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Open Mic",
     "date": "2026-12-14",
@@ -2330,13 +2310,8 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
-   {
-    "artist": "Disco 300 w/ DJ JD Arnold!",
-    "date": "2026-12-12",
-    "venue": "Numbers"
-   },
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
     "date": "2026-12-18",
@@ -2380,7 +2355,7 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "Shafi Hossain",
@@ -2405,13 +2380,8 @@
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
-   {
-    "artist": "Tooloji - Ages",
-    "date": "2026-12-12",
-    "venue": "Scout Bar"
-   },
    {
     "artist": "The Spazmatics - Ages",
     "date": "2026-12-18",
@@ -2565,11 +2535,11 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2578,8 +2548,8 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2600,7 +2570,7 @@
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "Venna",
@@ -2738,6 +2708,11 @@
     "venue": "The Bronze Peacock"
    },
    {
+    "artist": "LA SANTA CECILIA - AMAR Y VIVIR - X YEARS",
+    "date": "2027-05-06",
+    "venue": "The Bronze Peacock"
+   },
+   {
     "artist": "Yendry",
     "date": "2027-05-15",
     "venue": "The Bronze Peacock"
@@ -2750,13 +2725,8 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
-   {
-    "artist": "A very HONKY Holiday",
-    "date": "2026-12-12",
-    "venue": "The Continental Club"
-   },
    {
     "artist": "Brazilian Night \u2013 Houston",
     "date": "2026-12-18",
@@ -2880,7 +2850,7 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "The Westway w/ QYO Vadis, Static Slums and Envy Room",
@@ -3040,28 +3010,8 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
-   {
-    "artist": "Jes Schneider",
-    "date": "2026-12-12",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "Joseph Crump",
-    "date": "2026-12-12",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "Susan Hickman",
-    "date": "2026-12-12",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "Little Outfit",
-    "date": "2026-12-12",
-    "venue": "The Rustic"
-   },
    {
     "artist": "Krista Gene",
     "date": "2026-12-13",
@@ -3580,7 +3530,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "As Cities Burn",
@@ -3615,7 +3565,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "Andrea Bocelli",
@@ -3740,13 +3690,8 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
-   {
-    "artist": "PLAYGRND SERIES HOUSTON (21 and Over)",
-    "date": "2026-12-12",
-    "venue": "Warehouse Live Midtown"
-   },
    {
     "artist": "Kapo",
     "date": "2026-12-17",
@@ -3800,7 +3745,7 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "Scott Bradlee\u2019s Postmodern Jukebox \u2013 The Future Is Vintage World Tour",
