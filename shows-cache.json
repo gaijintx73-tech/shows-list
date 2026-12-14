@@ -138,6 +138,11 @@
   "as_of": "2026-12-13",
   "shows": [
    {
+    "artist": "Main Stage",
+    "date": "2027-01-30",
+    "venue": "Axelrad"
+   },
+   {
     "artist": "ATTIC",
     "date": "2027-04-10",
     "venue": "Axelrad"
@@ -533,11 +538,6 @@
   "as_of": "2026-12-13",
   "shows": [
    {
-    "artist": "Robert Hartye Band",
-    "date": "2026-12-13",
-    "venue": "Dan Electro's"
-   },
-   {
     "artist": "End of The Year Punk Party w/ BFN Productions",
     "date": "2026-12-13",
     "venue": "Dan Electro's"
@@ -915,6 +915,11 @@
    {
     "artist": "Karaoke Mondays",
     "date": "2027-02-22",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Shawn Allen\u2019s Music Mixer & Jam",
+    "date": "2027-02-23",
     "venue": "Dan Electro's"
    }
   ]
@@ -2445,7 +2450,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
     "artist": "NieR:Orchestra Concert",
@@ -2515,21 +2520,21 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "shows": [
    {
-    "artist": "The Nutcracker - Sat.",
-    "date": "2026-12-12",
+    "artist": "CDA Annual Winter Showcase - 2 tickets in 1",
+    "date": "2026-12-17",
     "venue": "Stafford Centre"
    },
    {
-    "artist": "The Nutcracker - Sat. Evening",
-    "date": "2026-12-12",
+    "artist": "CDA Annual Winter Showcase - Show 1",
+    "date": "2026-12-17",
     "venue": "Stafford Centre"
    },
    {
-    "artist": "The Nutcracker - Sun.",
-    "date": "2026-12-13",
+    "artist": "CDA Annual Winter Showcase - Show 2",
+    "date": "2026-12-17",
     "venue": "Stafford Centre"
    }
   ]
@@ -2538,13 +2543,13 @@
   "as_of": "2026-12-13",
   "shows": [
    {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2553,13 +2558,13 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "SHFL Xmas Party 3pm-6pm",
-    "date": "2026-12-20",
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
+    "artist": "SHFL Xmas Party 3pm-6pm",
+    "date": "2026-12-20",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2727,6 +2732,11 @@
  "The Continental Club": {
   "as_of": "2026-12-13",
   "shows": [
+   {
+    "artist": "Deeds Not Words Benefit Show for the Texas Advocacy Project",
+    "date": "2026-12-13",
+    "venue": "The Continental Club"
+   },
    {
     "artist": "Brazilian Night \u2013 Houston",
     "date": "2026-12-18",
