@@ -130,7 +130,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "Main Stage",
@@ -145,7 +145,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "Stellar (An Incubus Experience), Zen (The Music of Bush), Evil Empire (Rage Against The Machine tribute), Unit Shifter (Nirvana tribute)",
@@ -175,13 +175,8 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
-   {
-    "artist": "Wishy",
-    "date": "2026-12-14",
-    "venue": "Bad Astronaut Brewing"
-   },
    {
     "artist": "Heavy Metal Market 3rd Anniversary",
     "date": "2026-12-18",
@@ -525,23 +520,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
-   {
-    "artist": "Houston Business Group Happy Hour",
-    "date": "2026-12-14",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "The Royal Dukes Showcase",
-    "date": "2026-12-14",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "Karaoke Mondays",
-    "date": "2026-12-14",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Shawn Allen's Music Mixer & Jam",
     "date": "2026-12-15",
@@ -911,17 +891,27 @@
     "artist": "Jack and Jan Happy Hour Show",
     "date": "2027-02-24",
     "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Country & Cumbia Steak Night",
+    "date": "2027-02-24",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Sqwerv",
+    "date": "2027-02-25",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Karaoke Mondays",
+    "date": "2027-03-01",
+    "venue": "Dan Electro's"
    }
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
-   {
-    "artist": "Shaun Cassidy - UNWRAPPED: Songs & Stories For the Holidays",
-    "date": "2026-12-14",
-    "venue": "Dosey Doe"
-   },
    {
     "artist": "Mindi Abair's I Can't Wait for Christmas Tour",
     "date": "2026-12-15",
@@ -1150,6 +1140,11 @@
    {
     "artist": "Blacktop Mojo",
     "date": "2027-03-26",
+    "venue": "Dosey Doe"
+   },
+   {
+    "artist": "Ally Venable",
+    "date": "2027-04-01",
     "venue": "Dosey Doe"
    },
    {
@@ -1785,13 +1780,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
-   {
-    "artist": "Open Mic",
-    "date": "2026-12-14",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Trish & Darin",
     "date": "2026-12-15",
@@ -2233,6 +2223,11 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
+    "artist": "The Deltaz",
+    "date": "2027-04-09",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
     "artist": "Seth Walker",
     "date": "2027-04-09",
     "venue": "McGonigel's Mucky Duck"
@@ -2285,7 +2280,7 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
@@ -2330,7 +2325,7 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "Shafi Hossain",
@@ -2420,16 +2415,11 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "NieR:Orchestra Concert",
     "date": "2026-12-19",
-    "venue": "Smart Financial Centre"
-   },
-   {
-    "artist": "Keith Sweat with Special Guest Kut Klose",
-    "date": "2026-12-20",
     "venue": "Smart Financial Centre"
    },
    {
@@ -2486,11 +2476,16 @@
     "artist": "Yuridia",
     "date": "2027-03-11",
     "venue": "Smart Financial Centre"
+   },
+   {
+    "artist": "Morat",
+    "date": "2027-03-13",
+    "venue": "Smart Financial Centre"
    }
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "CDA Annual Winter Showcase - 2 tickets in 1",
@@ -2510,11 +2505,31 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "Jiggy Zaza",
     "date": "2027-01-23",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "SHFL Xmas Party 3pm-6pm",
+    "date": "2026-12-20",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Clown Photoshoot 3-6",
+    "date": "2027-02-03",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2525,21 +2540,6 @@
    {
     "artist": "Jeffrey Lewis & The Voltage",
     "date": "2027-02-13",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "SHFL Xmas Party 3pm-6pm",
-    "date": "2026-12-20",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    }
   ]
@@ -2695,7 +2695,7 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "Brazilian Night \u2013 Houston",
@@ -2745,6 +2745,11 @@
    {
     "artist": "Dusty Miller and the Spurflowers",
     "date": "2027-01-15",
+    "venue": "The Continental Club"
+   },
+   {
+    "artist": "KORE Festival",
+    "date": "2027-01-16",
     "venue": "The Continental Club"
    },
    {
@@ -2820,8 +2825,13 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
+   {
+    "artist": "Pretty In Punk w/ Boof, War Bride, Tonya And The Hardings and More",
+    "date": "2027-01-02",
+    "venue": "The End"
+   },
    {
     "artist": "The Westway w/ QYO Vadis, Static Slums and Envy Room",
     "date": "2027-01-03",
@@ -2980,7 +2990,7 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "Ryan Winslow",
@@ -3490,7 +3500,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "As Cities Burn",
@@ -3705,7 +3715,7 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "Pi\u2019erre Bourne: Made In Paris",
