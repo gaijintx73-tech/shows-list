@@ -913,11 +913,6 @@
   "as_of": "2026-12-15",
   "shows": [
    {
-    "artist": "Mindi Abair's I Can't Wait for Christmas Tour",
-    "date": "2026-12-15",
-    "venue": "Dosey Doe"
-   },
-   {
     "artist": "Mike Zito Band",
     "date": "2026-12-16",
     "venue": "Dosey Doe"
@@ -1200,6 +1195,11 @@
    {
     "artist": "Madam Radar",
     "date": "2027-05-08",
+    "venue": "Dosey Doe"
+   },
+   {
+    "artist": "Already Gone \u2013 Eagles Tribute Band",
+    "date": "2027-05-15",
     "venue": "Dosey Doe"
    },
    {
@@ -1988,6 +1988,11 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
+    "artist": "Kimberly Dawn Price",
+    "date": "2027-01-23",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
     "artist": "Open Mic",
     "date": "2027-01-25",
     "venue": "McGonigel's Mucky Duck"
@@ -2518,16 +2523,6 @@
   "as_of": "2026-12-15",
   "shows": [
    {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
-    "venue": "Super Happy Fun Land"
-   },
-   {
     "artist": "Jeffrey Lewis & The Voltage",
     "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
@@ -2543,8 +2538,18 @@
     "venue": "Super Happy Fun Land"
    },
    {
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "SHFL Xmas Party 3pm-6pm",
     "date": "2026-12-20",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2835,6 +2840,11 @@
    {
     "artist": "The Black Rose (Black Crowes Tribute) and Hot Rocks (Rolling Stones Tribute)",
     "date": "2027-06-04",
+    "venue": "The Continental Club"
+   },
+   {
+    "artist": "Carsie Blanton",
+    "date": "2027-06-05",
     "venue": "The Continental Club"
    }
   ]
@@ -3848,12 +3858,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
+    "artist": "Gimme Gimme Disco",
     "date": "2027-01-23",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Gimme Gimme Disco",
+    "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
     "date": "2027-01-23",
     "venue": "White Oak Music Hall"
    },
@@ -3988,12 +3998,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Radio Free Alice",
+    "artist": "Beach Bunny: Out of Office Tour",
     "date": "2027-03-05",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Beach Bunny: Out of Office Tour",
+    "artist": "Radio Free Alice",
     "date": "2027-03-05",
     "venue": "White Oak Music Hall"
    },
@@ -4178,12 +4188,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Akriila",
+    "artist": "Terrian \u2013 Mad Big World Tour",
     "date": "2027-04-24",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Terrian \u2013 Mad Big World Tour",
+    "artist": "Akriila",
     "date": "2027-04-24",
     "venue": "White Oak Music Hall"
    },
@@ -4218,18 +4228,23 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Hurray for the Riff Raff: Utopian Impulse Tour",
+    "artist": "DJ Shadow Celebrates 30 Years of Endtroducing",
     "date": "2027-05-07",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "DJ Shadow Celebrates 30 Years of Endtroducing",
+    "artist": "Hurray For The Riff Raff: Utopian Impulse Tour",
     "date": "2027-05-07",
     "venue": "White Oak Music Hall"
    },
    {
     "artist": "Gavin Adcock: The Day I Hang It Up Tour 2027",
     "date": "2027-05-08",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "PRIMUS \u2013 Spring 2027",
+    "date": "2027-05-09",
     "venue": "White Oak Music Hall"
    },
    {
