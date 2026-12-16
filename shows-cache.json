@@ -1,16 +1,16 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-16",
   "shows": [
    {
-    "artist": "Limb Exchange, Eden Is Waiting, A Call For Blood, April Left With Silence",
-    "date": "2026-12-12",
+    "artist": "Wendegos Vendetta, Johnny and the Hellhounds, Falsify, Bar Rats, Iperion",
+    "date": "2027-01-23",
     "venue": "1810 Ojeman"
    }
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Blue October: The Foiled 20th Anniversary World Tour",
@@ -130,7 +130,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Main Stage",
@@ -145,7 +145,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Stellar (An Incubus Experience), Zen (The Music of Bush), Evil Empire (Rage Against The Machine tribute), Unit Shifter (Nirvana tribute)",
@@ -175,7 +175,7 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Heavy Metal Market 3rd Anniversary",
@@ -300,13 +300,8 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
-   {
-    "artist": "Smith & Myers",
-    "date": "2026-12-15",
-    "venue": "Bayou Music Center"
-   },
    {
     "artist": "Underoath - Define the Great Line 20th Anniversary Tour",
     "date": "2026-12-16",
@@ -395,7 +390,7 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "NGHTMRE (18 and Over)",
@@ -520,13 +515,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
-   {
-    "artist": "Shawn Allen's Music Mixer & Jam",
-    "date": "2026-12-15",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Synergy One Lending Happy Hour",
     "date": "2026-12-16",
@@ -906,11 +896,16 @@
     "artist": "Karaoke Mondays",
     "date": "2027-03-01",
     "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Shawn Allen\u2019s Music Mixer & Jam",
+    "date": "2027-03-02",
+    "venue": "Dan Electro's"
    }
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Mike Zito Band",
@@ -1210,7 +1205,7 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Robert Earl Keen - I Will Survive...Christmas",
@@ -1378,6 +1373,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "The Pink Floyd Laser Spectacular",
+    "date": "2027-02-20",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "Tate Butts",
     "date": "2027-02-21",
     "venue": "House of Blues"
@@ -1448,6 +1448,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "LOS AUT\u00c9NTICOS DECADENTES - USA TOUR 2027",
+    "date": "2027-03-12",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "natalie jinju",
     "date": "2027-03-12",
     "venue": "House of Blues"
@@ -1480,6 +1485,11 @@
    {
     "artist": "The Interrupters",
     "date": "2027-03-24",
+    "venue": "House of Blues"
+   },
+   {
+    "artist": "Spencer Sutherland: Le Lovesick Tour",
+    "date": "2027-03-25",
     "venue": "House of Blues"
    },
    {
@@ -1553,6 +1563,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "A Lesson In Romantics - 20 Year Anniversary Tour",
+    "date": "2027-04-13",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "Black Violin: The Be Free Tour",
     "date": "2027-04-15",
     "venue": "House of Blues"
@@ -1568,6 +1583,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "Orca - Shed Tour",
+    "date": "2027-04-22",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "Trampled By Turtles",
     "date": "2027-04-23",
     "venue": "House of Blues"
@@ -1580,6 +1600,16 @@
    {
     "artist": "Haute & Freddy - Bigger Disgrace Tour",
     "date": "2027-04-27",
+    "venue": "House of Blues"
+   },
+   {
+    "artist": "Reel Big Fish - Turn The Radio Off 30th Anniversary Celebration",
+    "date": "2027-04-28",
+    "venue": "House of Blues"
+   },
+   {
+    "artist": "Rehash*",
+    "date": "2027-04-29",
     "venue": "House of Blues"
    },
    {
@@ -1640,7 +1670,7 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Chris Cagle",
@@ -1790,13 +1820,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
-   {
-    "artist": "Trish & Darin",
-    "date": "2026-12-15",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "with Private Party",
     "date": "2026-12-16",
@@ -2188,6 +2213,11 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
+    "artist": "Bri Fletcher",
+    "date": "2027-03-06",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
     "artist": "Pug Johnson & Jessee Lee",
     "date": "2027-03-09",
     "venue": "McGonigel's Mucky Duck"
@@ -2295,7 +2325,7 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
@@ -2340,7 +2370,7 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Shafi Hossain",
@@ -2365,7 +2395,7 @@
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "The Spazmatics - Ages",
@@ -2500,7 +2530,7 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "CDA Annual Winter Showcase - 2 tickets in 1",
@@ -2523,6 +2553,16 @@
   "as_of": "2026-12-15",
   "shows": [
    {
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "Jeffrey Lewis & The Voltage",
     "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
@@ -2538,18 +2578,8 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
-    "venue": "Super Happy Fun Land"
-   },
-   {
     "artist": "SHFL Xmas Party 3pm-6pm",
     "date": "2026-12-20",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2560,7 +2590,7 @@
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "ksuuvi",
@@ -2668,6 +2698,11 @@
     "venue": "The Bronze Peacock"
    },
    {
+    "artist": "Spencer Sutherland: Le Lovesick Tour",
+    "date": "2027-03-25",
+    "venue": "The Bronze Peacock"
+   },
+   {
     "artist": "Gus Dapperton: 4 Dear Life Tour",
     "date": "2027-03-26",
     "venue": "The Bronze Peacock"
@@ -2698,6 +2733,11 @@
     "venue": "The Bronze Peacock"
    },
    {
+    "artist": "Orca - Shed Tour",
+    "date": "2027-04-22",
+    "venue": "The Bronze Peacock"
+   },
+   {
     "artist": "LA SANTA CECILIA - AMAR Y VIVIR - X YEARS",
     "date": "2027-05-06",
     "venue": "The Bronze Peacock"
@@ -2715,7 +2755,7 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Brazilian Night \u2013 Houston",
@@ -2850,7 +2890,7 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Pretty In Punk w/ Boof, War Bride, Tonya And The Hardings and More",
@@ -3015,7 +3055,7 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Ryan Winslow",
@@ -3525,7 +3565,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "As Cities Burn",
@@ -3560,7 +3600,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Andrea Bocelli",
@@ -3690,7 +3730,7 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
    {
     "artist": "Kapo",
@@ -3770,13 +3810,8 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "shows": [
-   {
-    "artist": "Pi\u2019erre Bourne: Made In Paris",
-    "date": "2026-12-15",
-    "venue": "White Oak Music Hall"
-   },
    {
     "artist": "ROA: USA Tour",
     "date": "2026-12-16",
@@ -3858,12 +3893,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Gimme Gimme Disco",
+    "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
     "date": "2027-01-23",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
+    "artist": "Gimme Gimme Disco",
     "date": "2027-01-23",
     "venue": "White Oak Music Hall"
    },
@@ -3988,22 +4023,22 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "The Strike",
-    "date": "2027-03-04",
-    "venue": "White Oak Music Hall"
-   },
-   {
     "artist": "Siaynoq \u2013 Live",
     "date": "2027-03-04",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Beach Bunny: Out of Office Tour",
-    "date": "2027-03-05",
+    "artist": "The Strike",
+    "date": "2027-03-04",
     "venue": "White Oak Music Hall"
    },
    {
     "artist": "Radio Free Alice",
+    "date": "2027-03-05",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "Beach Bunny: Out of Office Tour",
     "date": "2027-03-05",
     "venue": "White Oak Music Hall"
    },
