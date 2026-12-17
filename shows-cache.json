@@ -1,6 +1,6 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "Wendegos Vendetta, Johnny and the Hellhounds, Falsify, Bar Rats, Iperion",
@@ -10,7 +10,7 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "Blue October: The Foiled 20th Anniversary World Tour",
@@ -50,6 +50,11 @@
    {
     "artist": "Kenia OS: K de Karma Tour",
     "date": "2027-02-24",
+    "venue": "713 Music Hall"
+   },
+   {
+    "artist": "THE BRIDGE AND THE MOTHER FEATURING TOBE + FAT NWIGWE",
+    "date": "2027-02-27",
     "venue": "713 Music Hall"
    },
    {
@@ -130,7 +135,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "Main Stage",
@@ -145,7 +150,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "Stellar (An Incubus Experience), Zen (The Music of Bush), Evil Empire (Rage Against The Machine tribute), Unit Shifter (Nirvana tribute)",
@@ -175,7 +180,7 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "Heavy Metal Market 3rd Anniversary",
@@ -310,13 +315,8 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
-   {
-    "artist": "Underoath - Define the Great Line 20th Anniversary Tour",
-    "date": "2026-12-16",
-    "venue": "Bayou Music Center"
-   },
    {
     "artist": "William Beckmann - Las Posadas Tour with special guest June & Giles",
     "date": "2026-12-17",
@@ -350,6 +350,11 @@
    {
     "artist": "The Plot In You: WORLD TOUR: PART 1",
     "date": "2027-03-28",
+    "venue": "Bayou Music Center"
+   },
+   {
+    "artist": "Forever K-Pop",
+    "date": "2027-04-01",
     "venue": "Bayou Music Center"
    },
    {
@@ -400,7 +405,7 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "NGHTMRE (18 and Over)",
@@ -443,6 +448,11 @@
     "venue": "DUCTWORK"
    },
    {
+    "artist": "horsegiirL - Ages",
+    "date": "2027-01-02",
+    "venue": "DUCTWORK"
+   },
+   {
     "artist": "Sasha & John Digweed - Ages",
     "date": "2027-01-09",
     "venue": "DUCTWORK"
@@ -460,6 +470,11 @@
    {
     "artist": "Kream - Ages",
     "date": "2027-01-30",
+    "venue": "DUCTWORK"
+   },
+   {
+    "artist": "AYYBO (18 and Over)",
+    "date": "2027-02-06",
     "venue": "DUCTWORK"
    },
    {
@@ -525,13 +540,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
-   {
-    "artist": "Synergy One Lending Happy Hour",
-    "date": "2026-12-16",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "CLFA Happy Meowr",
     "date": "2026-12-17",
@@ -911,17 +921,22 @@
     "artist": "Karaoke Mondays",
     "date": "2027-03-01",
     "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Shawn Allen\u2019s Music Mixer & Jam",
+    "date": "2027-03-02",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Cris Crochemore Sunday Blues Brunch",
+    "date": "2027-03-07",
+    "venue": "Dan Electro's"
    }
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
-   {
-    "artist": "Mike Zito Band",
-    "date": "2026-12-16",
-    "venue": "Dosey Doe"
-   },
    {
     "artist": "Joe Burlison's Christmas Jazz",
     "date": "2026-12-18",
@@ -1193,6 +1208,11 @@
     "venue": "Dosey Doe"
    },
    {
+    "artist": "D.K. Harrell",
+    "date": "2027-04-18",
+    "venue": "Dosey Doe"
+   },
+   {
     "artist": "Patty Larkin",
     "date": "2027-05-06",
     "venue": "Dosey Doe"
@@ -1215,13 +1235,8 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
-   {
-    "artist": "Robert Earl Keen - I Will Survive...Christmas",
-    "date": "2026-12-16",
-    "venue": "House of Blues"
-   },
    {
     "artist": "ksuuvi",
     "date": "2026-12-18",
@@ -1483,6 +1498,11 @@
     "venue": "House of Blues"
    },
    {
+    "artist": "Kami Kehoe - Love Is A Weapon Tour 2027",
+    "date": "2027-03-14",
+    "venue": "House of Blues"
+   },
+   {
     "artist": "nomi.: this wolf may cry tour",
     "date": "2027-03-18",
     "venue": "House of Blues"
@@ -1573,7 +1593,7 @@
     "venue": "House of Blues"
    },
    {
-    "artist": "A Lesson In Romantics - 20 Year Anniversary Tour",
+    "artist": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
     "date": "2027-04-13",
     "venue": "House of Blues"
    },
@@ -1680,13 +1700,8 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
-   {
-    "artist": "Chris Cagle",
-    "date": "2026-12-31",
-    "venue": "Houston Arena Theatre"
-   },
    {
     "artist": "Morris Day & The Time, The Bar-Kays & Sheila E",
     "date": "2027-01-15",
@@ -1723,8 +1738,18 @@
     "venue": "Houston Arena Theatre"
    },
    {
+    "artist": "Mariachi Invitational",
+    "date": "2027-03-13",
+    "venue": "Houston Arena Theatre"
+   },
+   {
     "artist": "La Arrolladora Banda Lim\u00f3n",
     "date": "2027-04-17",
+    "venue": "Houston Arena Theatre"
+   },
+   {
+    "artist": "Chris Cagle",
+    "date": "2027-05-21",
     "venue": "Houston Arena Theatre"
    },
    {
@@ -1830,30 +1855,10 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
-    "artist": "with Private Party",
-    "date": "2026-12-16",
-    "venue": "McGonigel's Mucky Duck"
-   },
-   {
-    "artist": "Martin Burnistons 33nd Annual Singalong",
-    "date": "2026-12-17",
-    "venue": "McGonigel's Mucky Duck"
-   },
-   {
-    "artist": "Martin Burnistons 33nd Annual Singalong",
-    "date": "2026-12-18",
-    "venue": "McGonigel's Mucky Duck"
-   },
-   {
     "artist": "Christmas Singalong - Kids Show",
-    "date": "2026-12-19",
-    "venue": "McGonigel's Mucky Duck"
-   },
-   {
-    "artist": "Martin Burnistons 33nd Annual Singalong",
     "date": "2026-12-19",
     "venue": "McGonigel's Mucky Duck"
    },
@@ -2340,7 +2345,7 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
@@ -2385,7 +2390,7 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "Shafi Hossain",
@@ -2410,7 +2415,7 @@
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "The Spazmatics - Ages",
@@ -2420,6 +2425,11 @@
    {
     "artist": "Double Vision- a tribute to Foreigner - Ages",
     "date": "2027-01-02",
+    "venue": "Scout Bar"
+   },
+   {
+    "artist": "Human Clay- the premier national touring Creed tribute band - Ages",
+    "date": "2027-01-08",
     "venue": "Scout Bar"
    },
    {
@@ -2475,7 +2485,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-15",
   "shows": [
    {
     "artist": "NieR:Orchestra Concert",
@@ -2545,7 +2555,7 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "CDA Annual Winter Showcase - 2 tickets in 1",
@@ -2565,16 +2575,16 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
-    "artist": "Manifesto",
-    "date": "2026-12-27",
+    "artist": "The Week Before Christmas Hiphop",
+    "date": "2026-12-19",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
+    "artist": "SHFL Xmas Party 3pm-6pm",
+    "date": "2026-12-20",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2583,8 +2593,18 @@
     "venue": "Super Happy Fun Land"
    },
    {
+    "artist": "Clown Photoshoot 3-6",
+    "date": "2027-02-03",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "Jiggy Zaza",
     "date": "2027-01-23",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Manifesto",
+    "date": "2026-12-27",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2593,19 +2613,14 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Clown Photoshoot 3-6",
-    "date": "2027-02-03",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "SHFL Xmas Party 3pm-6pm",
-    "date": "2026-12-20",
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
     "venue": "Super Happy Fun Land"
    }
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "ksuuvi",
@@ -2708,6 +2723,11 @@
     "venue": "The Bronze Peacock"
    },
    {
+    "artist": "Kami Kehoe - Love Is A Weapon Tour 2027",
+    "date": "2027-03-14",
+    "venue": "The Bronze Peacock"
+   },
+   {
     "artist": "nomi.: this wolf may cry tour",
     "date": "2027-03-18",
     "venue": "The Bronze Peacock"
@@ -2770,13 +2790,8 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
-   {
-    "artist": "Brazilian Night \u2013 Houston",
-    "date": "2026-12-18",
-    "venue": "The Continental Club"
-   },
    {
     "artist": "Carolyn Wonderland's Holiday Ramble featuring Rosie Flores and Shelley King",
     "date": "2026-12-19",
@@ -2905,7 +2920,7 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "Pretty In Punk w/ Boof, War Bride, Tonya And The Hardings and More",
@@ -2955,6 +2970,11 @@
    {
     "artist": "Davey Allen w/ Cris Hodges",
     "date": "2027-02-04",
+    "venue": "The End"
+   },
+   {
+    "artist": "Lilac Kings",
+    "date": "2027-02-07",
     "venue": "The End"
    },
    {
@@ -3070,13 +3090,8 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
-   {
-    "artist": "Ryan Winslow",
-    "date": "2026-12-16",
-    "venue": "The Rustic"
-   },
    {
     "artist": "Chad Ware",
     "date": "2026-12-18",
@@ -3580,7 +3595,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "As Cities Burn",
@@ -3598,6 +3613,11 @@
     "venue": "The Secret Group"
    },
    {
+    "artist": "80s Dance Party Houston!",
+    "date": "2027-02-26",
+    "venue": "The Secret Group"
+   },
+   {
     "artist": "As Cities Burn",
     "date": "2027-01-15",
     "venue": "The Secret Group"
@@ -3611,11 +3631,16 @@
     "artist": "Madds Buckley",
     "date": "2027-02-05",
     "venue": "The Secret Group"
+   },
+   {
+    "artist": "80s Dance Party Houston!",
+    "date": "2027-02-26",
+    "venue": "The Secret Group"
    }
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "Andrea Bocelli",
@@ -3745,7 +3770,7 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
    {
     "artist": "Kapo",
@@ -3825,13 +3850,8 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "shows": [
-   {
-    "artist": "ROA: USA Tour",
-    "date": "2026-12-16",
-    "venue": "White Oak Music Hall"
-   },
    {
     "artist": "ROA: USA Tour",
     "date": "2026-12-17",
