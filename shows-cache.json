@@ -773,6 +773,11 @@
     "venue": "Dan Electro's"
    },
    {
+    "artist": "Josh Calvin & Co. \u2013 Houston Debut",
+    "date": "2027-01-30",
+    "venue": "Dan Electro's"
+   },
+   {
     "artist": "HeartByrne",
     "date": "2027-01-30",
     "venue": "Dan Electro's"
@@ -920,11 +925,6 @@
    {
     "artist": "Shawn Allen\u2019s Music Mixer & Jam",
     "date": "2027-03-02",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "Cris Crochemore Sunday Blues Brunch",
-    "date": "2027-03-07",
     "venue": "Dan Electro's"
    }
   ]
@@ -1150,6 +1150,11 @@
    {
     "artist": "Blacktop Mojo",
     "date": "2027-03-26",
+    "venue": "Dosey Doe"
+   },
+   {
+    "artist": "Joe Burlison's Bourbon Street in the Pines",
+    "date": "2027-03-27",
     "venue": "Dosey Doe"
    },
    {
@@ -2495,7 +2500,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-18",
   "shows": [
    {
     "artist": "NieR:Orchestra Concert",
@@ -2525,6 +2530,11 @@
    {
     "artist": "Star Wars: A New Hope in Concert",
     "date": "2027-01-22",
+    "venue": "Smart Financial Centre"
+   },
+   {
+    "artist": "La La Land in Concert",
+    "date": "2027-02-06",
     "venue": "Smart Financial Centre"
    },
    {
@@ -2588,13 +2598,8 @@
   "as_of": "2026-12-18",
   "shows": [
    {
-    "artist": "The Week Before Christmas Hiphop",
-    "date": "2026-12-19",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
+    "artist": "Manifesto",
+    "date": "2026-12-27",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2603,23 +2608,18 @@
     "venue": "Super Happy Fun Land"
    },
    {
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
     "date": "2027-01-02",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Manifesto",
-    "date": "2026-12-27",
-    "venue": "Super Happy Fun Land"
-   },
-   {
     "artist": "Jiggy Zaza",
     "date": "2027-01-23",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "SHFL Xmas Party 3pm-6pm",
-    "date": "2026-12-20",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2630,6 +2630,16 @@
    {
     "artist": "Clown Photoshoot 3-6",
     "date": "2027-02-03",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "SHFL Xmas Party 3pm-6pm",
+    "date": "2026-12-20",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "The Week Before Christmas Hiphop",
+    "date": "2026-12-19",
     "venue": "Super Happy Fun Land"
    }
   ]
