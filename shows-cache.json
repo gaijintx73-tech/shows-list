@@ -1,6 +1,6 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Wendegos Vendetta, Johnny and the Hellhounds, Falsify, Bar Rats, Iperion",
@@ -10,13 +10,8 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
-   {
-    "artist": "Blue October: The Foiled 20th Anniversary World Tour",
-    "date": "2026-12-20",
-    "venue": "713 Music Hall"
-   },
    {
     "artist": "Alan Walker",
     "date": "2027-01-23",
@@ -125,7 +120,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Main Stage",
@@ -145,7 +140,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "The Return of Hold On Hollywood",
@@ -165,13 +160,8 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
-   {
-    "artist": "ILUKA - The Wings Tour",
-    "date": "2026-12-20",
-    "venue": "Bad Astronaut Brewing"
-   },
    {
     "artist": "30footFall w / Wee Beasties, Dropped Out, and War Bride",
     "date": "2026-12-25",
@@ -280,7 +270,7 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Daughtry - 20 Years Unplugged Tour",
@@ -360,7 +350,7 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "RuPaul - Ages",
@@ -495,18 +485,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
-   {
-    "artist": "Cookies with Clause \u2013 Client Appreciation Party",
-    "date": "2026-12-20",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "Nightbird - A Fleetwood Mac Tribute",
-    "date": "2026-12-20",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Women In Industry Happy Hour",
     "date": "2026-12-21",
@@ -886,17 +866,22 @@
     "artist": "The Royal Dukes Showcase",
     "date": "2027-03-08",
     "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Karaoke Mondays",
+    "date": "2027-03-08",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Shawn Allen\u2019s Music Mixer & Jam",
+    "date": "2027-03-09",
+    "venue": "Dan Electro's"
    }
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
-   {
-    "artist": "Mercury Houston",
-    "date": "2026-12-20",
-    "venue": "Dosey Doe"
-   },
    {
     "artist": "A Beach Boys Christmas!",
     "date": "2026-12-22",
@@ -1000,6 +985,11 @@
    {
     "artist": "East Texas Ramblers",
     "date": "2027-01-31",
+    "venue": "Dosey Doe"
+   },
+   {
+    "artist": "SHSU Jazz Ensemble Directed by Aric Schneller",
+    "date": "2027-02-05",
     "venue": "Dosey Doe"
    },
    {
@@ -1185,7 +1175,7 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Grand Ol' Christmas",
@@ -1655,7 +1645,7 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Morris Day & The Time, The Bar-Kays & Sheila E",
@@ -1810,7 +1800,7 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Open Mic",
@@ -2360,7 +2350,7 @@
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Double Vision- a tribute to Foreigner - Ages",
@@ -2510,13 +2500,8 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
-   {
-    "artist": "Houston Urban Nutcracker 2026 - Sunday",
-    "date": "2026-12-20",
-    "venue": "Stafford Centre"
-   },
    {
     "artist": "A Celtic Christmas by A Taste of Ireland Company",
     "date": "2026-12-22",
@@ -2526,47 +2511,17 @@
     "artist": "Commissioner Grady Prestage's Black Tie Party",
     "date": "2027-01-02",
     "venue": "Stafford Centre"
+   },
+   {
+    "artist": "Soundbox Studios Birthday Bash 2027",
+    "date": "2027-01-23",
+    "venue": "Stafford Centre"
    }
   ]
  },
  "Super Happy Fun Land": {
   "as_of": "2026-12-20",
   "shows": [
-   {
-    "artist": "Clown Photoshoot 3-6",
-    "date": "2027-02-03",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Burgerworld",
-    "date": "2027-01-08",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "SHFL Xmas Party 3pm-6pm",
-    "date": "2026-12-20",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Ancestral Tongue",
-    "date": "2027-03-21",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Manifesto",
-    "date": "2026-12-27",
-    "venue": "Super Happy Fun Land"
-   },
    {
     "artist": "Jeffrey Lewis & The Voltage",
     "date": "2027-02-13",
@@ -2576,11 +2531,46 @@
     "artist": "Jiggy Zaza",
     "date": "2027-01-23",
     "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Burgerworld",
+    "date": "2027-01-08",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Ancestral Tongue",
+    "date": "2027-03-21",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Manifesto",
+    "date": "2026-12-27",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "SHFL Xmas Party 3pm-6pm",
+    "date": "2026-12-20",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Clown Photoshoot 3-6",
+    "date": "2027-02-03",
+    "venue": "Super Happy Fun Land"
    }
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Brothel in Belize",
@@ -2755,7 +2745,7 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Boxing Day Beetle",
@@ -2870,7 +2860,7 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Yesterday\u2019s Lunchbox w/ Holly Powell & Woodcombe and Blackjack",
@@ -2879,6 +2869,11 @@
    },
    {
     "artist": "Pretty In Punk w/ Boof, War Bride, Tonya And The Hardings and More",
+    "date": "2027-01-02",
+    "venue": "The End"
+   },
+   {
+    "artist": "The Shotgun Experiment w/ Victorias Death Letter, Lethal and more",
     "date": "2027-01-02",
     "venue": "The End"
    },
@@ -3050,18 +3045,8 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
-   {
-    "artist": "Matt Chauvin",
-    "date": "2026-12-20",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "Eric Korb",
-    "date": "2026-12-20",
-    "venue": "The Rustic"
-   },
    {
     "artist": "Holiday Jams With Trent Minter",
     "date": "2026-12-23",
@@ -3580,7 +3565,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Andrea Bocelli",
@@ -3705,7 +3690,7 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Thrower w/ Lavi Bly",
@@ -3800,18 +3785,8 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
-   {
-    "artist": "Donovan Melero",
-    "date": "2026-12-20",
-    "venue": "White Oak Music Hall"
-   },
-   {
-    "artist": "Yaelokre",
-    "date": "2026-12-20",
-    "venue": "White Oak Music Hall"
-   },
    {
     "artist": "KenTheMan: One Night Stan",
     "date": "2026-12-27",
@@ -3853,12 +3828,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Gimme Gimme Disco",
+    "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
     "date": "2027-01-23",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
+    "artist": "Gimme Gimme Disco",
     "date": "2027-01-23",
     "venue": "White Oak Music Hall"
    },
@@ -3983,12 +3958,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Siaynoq",
+    "artist": "The Strike",
     "date": "2027-03-04",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "The Strike",
+    "artist": "Siaynoq",
     "date": "2027-03-04",
     "venue": "White Oak Music Hall"
    },
@@ -4033,12 +4008,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Christopher ANTON w Route 101: Depeche Mode Tribute & Vertigo Blue TM",
+    "artist": "Twin Temple: Doomed Lovers Tour",
     "date": "2027-03-13",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Twin Temple: Doomed Lovers Tour",
+    "artist": "Christopher ANTON w Route 101: Depeche Mode Tribute & Vertigo Blue TM",
     "date": "2027-03-13",
     "venue": "White Oak Music Hall"
    },
@@ -4068,22 +4043,22 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Earth To Eve",
-    "date": "2027-03-24",
-    "venue": "White Oak Music Hall"
-   },
-   {
     "artist": "Digable Planets",
     "date": "2027-03-24",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Noah Rinker",
-    "date": "2027-03-25",
+    "artist": "Earth To Eve",
+    "date": "2027-03-24",
     "venue": "White Oak Music Hall"
    },
    {
     "artist": "Cursive",
+    "date": "2027-03-25",
+    "venue": "White Oak Music Hall"
+   },
+   {
+    "artist": "Noah Rinker",
     "date": "2027-03-25",
     "venue": "White Oak Music Hall"
    },
@@ -4183,12 +4158,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Terrian: Mad Big World Tour",
+    "artist": "Akriila",
     "date": "2027-04-24",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Akriila",
+    "artist": "Terrian: Mad Big World Tour",
     "date": "2027-04-24",
     "venue": "White Oak Music Hall"
    },
