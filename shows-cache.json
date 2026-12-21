@@ -228,6 +228,11 @@
     "venue": "Bad Astronaut Brewing"
    },
    {
+    "artist": "Boldy James w / Apollo Brown & Skyzoo",
+    "date": "2027-02-26",
+    "venue": "Bad Astronaut Brewing"
+   },
+   {
     "artist": "PRADABAGSHAWTY & DIAMOND* LIVE IN HOUSTON!",
     "date": "2027-02-28",
     "venue": "Bad Astronaut Brewing"
@@ -2253,6 +2258,16 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
+    "artist": "J. Plank & G. Rhodes",
+    "date": "2027-04-20",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
+    "artist": "J. Plank & G. Rhodes",
+    "date": "2027-04-20",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
     "artist": "Robbie Fulks",
     "date": "2027-04-22",
     "venue": "McGonigel's Mucky Duck"
@@ -2295,20 +2310,10 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-21",
   "shows": [
    {
-    "artist": "Numbers Christmas Party!",
-    "date": "2026-12-19",
-    "venue": "Numbers"
-   },
-   {
     "artist": "Closed Christmas Day",
-    "date": "2026-12-25",
-    "venue": "Numbers"
-   },
-   {
-    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
     "date": "2026-12-25",
     "venue": "Numbers"
    },
@@ -2325,6 +2330,11 @@
    {
     "artist": "#bowieallnight!",
     "date": "2027-01-09",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Disco 300 w/ DJ JD Arnold!",
+    "date": "2027-01-16",
     "venue": "Numbers"
    },
    {
@@ -2430,7 +2440,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Boosie & Webbie - The Black Tie Experience",
@@ -2520,11 +2530,16 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "Jeffrey Lewis & The Voltage",
     "date": "2027-02-13",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Clown Photoshoot 3-6",
+    "date": "2027-02-03",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2533,23 +2548,8 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Burgerworld",
-    "date": "2027-01-08",
-    "venue": "Super Happy Fun Land"
-   },
-   {
     "artist": "Ancestral Tongue",
     "date": "2027-03-21",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2558,13 +2558,18 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "SHFL Xmas Party 3pm-6pm",
-    "date": "2026-12-20",
+    "artist": "Burgerworld",
+    "date": "2027-01-08",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Clown Photoshoot 3-6",
-    "date": "2027-02-03",
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
     "venue": "Super Happy Fun Land"
    }
   ]
@@ -3520,7 +3525,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "shows": [
    {
     "artist": "As Cities Burn",
