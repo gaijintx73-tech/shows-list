@@ -208,6 +208,11 @@
     "venue": "Bad Astronaut Brewing"
    },
    {
+    "artist": "SunSquabi",
+    "date": "2027-02-06",
+    "venue": "Bad Astronaut Brewing"
+   },
+   {
     "artist": "Babytron: The IV Tour",
     "date": "2027-02-12",
     "venue": "Bad Astronaut Brewing"
@@ -583,6 +588,11 @@
     "venue": "Dan Electro's"
    },
    {
+    "artist": "Post New Year Showcase: The Turnaways + Glancing + Ghost Motion",
+    "date": "2027-01-07",
+    "venue": "Dan Electro's"
+   },
+   {
     "artist": "CLFA Happy Meowr",
     "date": "2027-01-08",
     "venue": "Dan Electro's"
@@ -623,6 +633,11 @@
     "venue": "Dan Electro's"
    },
    {
+    "artist": "Horns & Soul at Dan Electro\u2019s: Honey Made + Girl Gang Brass Band",
+    "date": "2027-01-16",
+    "venue": "Dan Electro's"
+   },
+   {
     "artist": "ZZ King: A ZZ Top Tribute",
     "date": "2027-01-17",
     "venue": "Dan Electro's"
@@ -655,6 +670,11 @@
    {
     "artist": "Thursday Nights with Nether Hour 1/21",
     "date": "2027-01-21",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Pardi Gras III: A Celebration of Americana, Soul & Southern Roots",
+    "date": "2027-01-23",
     "venue": "Dan Electro's"
    },
    {
@@ -793,6 +813,11 @@
     "venue": "Dan Electro's"
    },
    {
+    "artist": "Qui \u201cPretty Strokes Tour\u201d Day Party/Concert",
+    "date": "2027-02-20",
+    "venue": "Dan Electro's"
+   },
+   {
     "artist": "Dave Matthews Band Matinee presented by Too Much To Say",
     "date": "2027-02-21",
     "venue": "Dan Electro's"
@@ -860,26 +885,6 @@
    {
     "artist": "Karaoke Mondays",
     "date": "2027-03-08",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "Shawn Allen\u2019s Music Mixer & Jam",
-    "date": "2027-03-09",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "CLFA Happy Meowr",
-    "date": "2027-03-12",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "Nirvana Grunge Xperience featuring Seven Circle Sunrise",
-    "date": "2027-03-13",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "The Darts / Hickoids / BC Binge",
-    "date": "2027-03-14",
     "venue": "Dan Electro's"
    }
   ]
@@ -2435,7 +2440,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-22",
   "shows": [
    {
     "artist": "Boosie & Webbie - The Black Tie Experience",
@@ -2528,13 +2533,8 @@
   "as_of": "2026-12-22",
   "shows": [
    {
-    "artist": "Burgerworld",
-    "date": "2027-01-08",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
+    "artist": "Clown Photoshoot 3-6",
+    "date": "2027-02-03",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2543,8 +2543,8 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
+    "artist": "Burgerworld",
+    "date": "2027-01-08",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2553,18 +2553,23 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Clown Photoshoot 3-6",
-    "date": "2027-02-03",
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
    },
    {
     "artist": "Manifesto",
     "date": "2026-12-27",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
     "venue": "Super Happy Fun Land"
    }
   ]
@@ -3823,6 +3828,11 @@
     "venue": "White Oak Music Hall"
    },
    {
+    "artist": "Feign & Collude w/ Diosa & Blackhat",
+    "date": "2027-01-22",
+    "venue": "White Oak Music Hall"
+   },
+   {
     "artist": "Vansire",
     "date": "2027-01-22",
     "venue": "White Oak Music Hall"
@@ -3898,12 +3908,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Forrest Nolan: Indie Movie Soundtrack Live",
+    "artist": "Johnnie Guilbert",
     "date": "2027-02-21",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Johnnie Guilbert",
+    "artist": "Forrest Nolan: Indie Movie Soundtrack Live",
     "date": "2027-02-21",
     "venue": "White Oak Music Hall"
    },
@@ -4158,12 +4168,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Akriila",
+    "artist": "Terrian: Mad Big World Tour",
     "date": "2027-04-24",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Terrian: Mad Big World Tour",
+    "artist": "Akriila",
     "date": "2027-04-24",
     "venue": "White Oak Music Hall"
    },
@@ -4198,12 +4208,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "DJ Shadow Celebrates 30 Years of Endtroducing",
+    "artist": "Hurray For The Riff Raff: Utopian Impulse Tour",
     "date": "2027-05-07",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Hurray For The Riff Raff: Utopian Impulse Tour",
+    "artist": "DJ Shadow Celebrates 30 Years of Endtroducing",
     "date": "2027-05-07",
     "venue": "White Oak Music Hall"
    },
