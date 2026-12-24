@@ -1,6 +1,6 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Wendegos Vendetta, Johnny and the Hellhounds, Falsify, Bar Rats, Iperion",
@@ -10,7 +10,7 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Alan Walker",
@@ -120,7 +120,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Main Stage",
@@ -140,7 +140,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "The Return of Hold On Hollywood",
@@ -160,7 +160,7 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "30footFall w / Wee Beasties, Dropped Out, and War Bride",
@@ -280,7 +280,7 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Daughtry - 20 Years Unplugged Tour",
@@ -360,7 +360,7 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "RuPaul - Ages",
@@ -491,22 +491,17 @@
     "artist": "LSDREAM",
     "date": "2027-04-08",
     "venue": "DUCTWORK"
+   },
+   {
+    "artist": "Two Friends",
+    "date": "2027-06-24",
+    "venue": "DUCTWORK"
    }
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
-   {
-    "artist": "Jack and Jan Happy Hour Show",
-    "date": "2026-12-23",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "A Country Cumbia Xmas",
-    "date": "2026-12-23",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Racket",
     "date": "2026-12-26",
@@ -886,11 +881,16 @@
     "artist": "Shawn Allen\u2019s Music Mixer & Jam",
     "date": "2027-03-09",
     "venue": "Dan Electro's"
+   },
+   {
+    "artist": "CLFA Happy Meowr",
+    "date": "2027-03-12",
+    "venue": "Dan Electro's"
    }
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "New Year's Eve with Piano Punch \"Dueling Pianos\"",
@@ -1180,13 +1180,8 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
-   {
-    "artist": "Hunxho - 2 Night Only Tour",
-    "date": "2026-12-23",
-    "venue": "House of Blues"
-   },
    {
     "artist": "Toadies: The Charmer Tour",
     "date": "2026-12-28",
@@ -1645,7 +1640,7 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Morris Day & The Time, The Bar-Kays & Sheila E",
@@ -1800,13 +1795,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
-   {
-    "artist": "Irish Session",
-    "date": "2026-12-23",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Tony Kamel",
     "date": "2026-12-26",
@@ -2188,6 +2178,21 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
+    "artist": "St Patricks Day Celebration Reserved Seating 5pm-9pm",
+    "date": "2027-03-17",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
+    "artist": "St Patricks Day Celebration Reserved Seating 11am-4:30pm",
+    "date": "2027-03-17",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
+    "artist": "St Patricks Day Celebration Reserved Seating 5pm-9pm",
+    "date": "2027-03-17",
+    "venue": "McGonigel's Mucky Duck"
+   },
+   {
     "artist": "Sweet Megg",
     "date": "2027-03-20",
     "venue": "McGonigel's Mucky Duck"
@@ -2253,11 +2258,6 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
-    "artist": "J. Plank & G. Rhodes",
-    "date": "2027-04-20",
-    "venue": "McGonigel's Mucky Duck"
-   },
-   {
     "artist": "Robbie Fulks",
     "date": "2027-04-22",
     "venue": "McGonigel's Mucky Duck"
@@ -2296,11 +2296,16 @@
     "artist": "Sundance Head",
     "date": "2027-06-18",
     "venue": "McGonigel's Mucky Duck"
+   },
+   {
+    "artist": "Dan Navarro",
+    "date": "2027-06-24",
+    "venue": "McGonigel's Mucky Duck"
    }
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Closed Christmas Day",
@@ -2355,7 +2360,7 @@
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Double Vision- a tribute to Foreigner - Ages",
@@ -2435,7 +2440,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-20",
   "shows": [
    {
     "artist": "Boosie & Webbie - The Black Tie Experience",
@@ -2505,7 +2510,7 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Commissioner Grady Prestage's Black Tie Party",
@@ -2525,31 +2530,16 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
     "venue": "Super Happy Fun Land"
    },
    {
     "artist": "Jeffrey Lewis & The Voltage",
     "date": "2027-02-13",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Ancestral Tongue",
-    "date": "2027-03-21",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Clown Photoshoot 3-6",
-    "date": "2027-02-03",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2563,14 +2553,34 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Ancestral Tongue",
+    "date": "2027-03-21",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Chinese New Year",
+    "date": "2027-02-06",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Clown Photoshoot 3-6",
+    "date": "2027-02-03",
     "venue": "Super Happy Fun Land"
    }
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Brothel in Belize",
@@ -2745,7 +2755,7 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Boxing Day Beetle",
@@ -2860,7 +2870,7 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Yesterday\u2019s Lunchbox w/ Holly Powell & Woodcombe and Blackjack",
@@ -3045,13 +3055,8 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
-   {
-    "artist": "Holiday Jams With Trent Minter",
-    "date": "2026-12-23",
-    "venue": "The Rustic"
-   },
    {
     "artist": "Alejandro Miramontes",
     "date": "2026-12-26",
@@ -3520,7 +3525,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "As Cities Burn",
@@ -3565,7 +3570,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Andrea Bocelli",
@@ -3690,7 +3695,7 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "Thrower w/ Lavi Bly",
@@ -3785,7 +3790,7 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "shows": [
    {
     "artist": "KenTheMan: One Night Stan",
