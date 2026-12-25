@@ -1,6 +1,6 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "Wendegos Vendetta, Johnny and the Hellhounds, Falsify, Bar Rats, Iperion",
@@ -120,7 +120,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "Main Stage",
@@ -140,7 +140,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "The Return of Hold On Hollywood",
@@ -160,7 +160,7 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "30footFall w / Wee Beasties, Dropped Out, and War Bride",
@@ -500,7 +500,7 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "Racket",
@@ -895,7 +895,7 @@
   ]
  },
  "Dosey Doe Big Barn": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "New Year's Eve with Piano Punch \"Dueling Pianos\"",
@@ -1800,7 +1800,7 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "Tony Kamel",
@@ -2310,7 +2310,7 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "Closed Christmas Day",
@@ -2445,7 +2445,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "Boosie & Webbie - The Black Tie Experience",
@@ -2515,7 +2515,7 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "Commissioner Grady Prestage's Black Tie Party",
@@ -2535,21 +2535,26 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
-   {
-    "artist": "Chinese New Year",
-    "date": "2027-02-06",
-    "venue": "Super Happy Fun Land"
-   },
    {
     "artist": "Burgerworld",
     "date": "2027-01-08",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Clown Photoshoot 3-6",
+    "date": "2027-02-03",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2563,23 +2568,18 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Clown Photoshoot 3-6",
-    "date": "2027-02-03",
+    "artist": "Chinese New Year",
+    "date": "2027-02-06",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
     "venue": "Super Happy Fun Land"
    },
    {
     "artist": "Ancestral Tongue",
     "date": "2027-03-21",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
    }
   ]
@@ -2760,13 +2760,8 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
-   {
-    "artist": "Boxing Day Beetle",
-    "date": "2026-12-26",
-    "venue": "The Continental Club"
-   },
    {
     "artist": "Rockin' Nye 2026",
     "date": "2026-12-31",
@@ -2875,7 +2870,7 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "Yesterday\u2019s Lunchbox w/ Holly Powell & Woodcombe and Blackjack",
@@ -3060,7 +3055,7 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "Alejandro Miramontes",
@@ -3530,7 +3525,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "As Cities Burn",
@@ -3795,7 +3790,7 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "shows": [
    {
     "artist": "KenTheMan: One Night Stan",
