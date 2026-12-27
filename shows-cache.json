@@ -1,6 +1,6 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Wendegos Vendetta, Johnny and the Hellhounds, Falsify, Bar Rats, Iperion",
@@ -10,7 +10,7 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Alan Walker",
@@ -120,7 +120,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Main Stage",
@@ -140,13 +140,8 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
-   {
-    "artist": "The Return of Hold On Hollywood",
-    "date": "2026-12-26",
-    "venue": "BFE Rock Club"
-   },
    {
     "artist": "Seek and Destroyerz (Metallica tribute), The Virulent (Megadeth tribute), One More Light (Linkin Park tribute), The Untouchables (Korn tribute), Fake It (Seether tribute)",
     "date": "2027-01-29",
@@ -160,13 +155,8 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
-   {
-    "artist": "Morningside Drive",
-    "date": "2026-12-26",
-    "venue": "Bad Astronaut Brewing"
-   },
    {
     "artist": "Bonsai Bar Every 2nd Saturday and 4th Tuesday",
     "date": "2026-12-28",
@@ -275,7 +265,7 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Daughtry - 20 Years Unplugged Tour",
@@ -355,13 +345,8 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
-   {
-    "artist": "RuPaul - Ages",
-    "date": "2026-12-26",
-    "venue": "DUCTWORK"
-   },
    {
     "artist": "Dombresky (18 and Over)",
     "date": "2026-12-27",
@@ -495,18 +480,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
-   {
-    "artist": "Racket",
-    "date": "2026-12-26",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "The Monicas No More Xmas 90\u2019s Bash! w/ Starleague",
-    "date": "2026-12-26",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "Sofar Sounds at Dan Electro\u2019s",
     "date": "2026-12-27",
@@ -655,6 +630,11 @@
    {
     "artist": "Thursday Nights with Nether Hour 1/21",
     "date": "2027-01-21",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Vinegar Strokes",
+    "date": "2027-01-23",
     "venue": "Dan Electro's"
    },
    {
@@ -1190,7 +1170,7 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Toadies: The Charmer Tour",
@@ -1650,7 +1630,7 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Morris Day & The Time, The Bar-Kays & Sheila E",
@@ -1805,13 +1785,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
-   {
-    "artist": "Tony Kamel",
-    "date": "2026-12-26",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Open Mic",
     "date": "2026-12-28",
@@ -2315,13 +2290,8 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
-   {
-    "artist": "Underworld\u2019s Monthly Bash!",
-    "date": "2026-12-26",
-    "venue": "Numbers"
-   },
    {
     "artist": "Numbers New Year\u2019s Eve 2026 \u2013 2027!",
     "date": "2026-12-31",
@@ -2365,7 +2335,7 @@
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Double Vision- a tribute to Foreigner - Ages",
@@ -2445,7 +2415,7 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-20",
   "shows": [
    {
     "artist": "Boosie & Webbie - The Black Tie Experience",
@@ -2515,7 +2485,7 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Commissioner Grady Prestage's Black Tie Party",
@@ -2535,13 +2505,8 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
-   {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
-    "venue": "Super Happy Fun Land"
-   },
    {
     "artist": "Ancestral Tongue",
     "date": "2027-03-21",
@@ -2553,8 +2518,23 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Clown Photoshoot 3-6",
-    "date": "2027-02-03",
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Manifesto",
+    "date": "2026-12-27",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Burgerworld",
+    "date": "2027-01-08",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2568,24 +2548,14 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Burgerworld",
-    "date": "2027-01-08",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Manifesto",
-    "date": "2026-12-27",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
+    "artist": "Clown Photoshoot 3-6",
+    "date": "2027-02-03",
     "venue": "Super Happy Fun Land"
    }
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Brothel in Belize",
@@ -2760,7 +2730,7 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Rockin' Nye 2026",
@@ -2870,7 +2840,7 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Yesterday\u2019s Lunchbox w/ Holly Powell & Woodcombe and Blackjack",
@@ -3055,23 +3025,8 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
-   {
-    "artist": "Alejandro Miramontes",
-    "date": "2026-12-26",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "Luke Lafleur",
-    "date": "2026-12-26",
-    "venue": "The Rustic"
-   },
-   {
-    "artist": "Phillip Craig",
-    "date": "2026-12-26",
-    "venue": "The Rustic"
-   },
    {
     "artist": "Ryan Adam Wells",
     "date": "2026-12-27",
@@ -3525,7 +3480,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "As Cities Burn",
@@ -3570,7 +3525,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Andrea Bocelli",
@@ -3695,7 +3650,7 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "Thrower w/ Lavi Bly",
@@ -3790,7 +3745,7 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "shows": [
    {
     "artist": "KenTheMan: One Night Stan",
