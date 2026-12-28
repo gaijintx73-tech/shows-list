@@ -163,7 +163,7 @@
     "venue": "Bad Astronaut Brewing"
    },
    {
-    "artist": "Cumbia Karaoke",
+    "artist": "Karaoke Wednesday Cumbia Night",
     "date": "2026-12-30",
     "venue": "Bad Astronaut Brewing"
    },
@@ -870,6 +870,11 @@
    {
     "artist": "Karaoke Mondays",
     "date": "2027-03-15",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Shawn Allen\u2019s Music Mixer & Jam",
+    "date": "2027-03-16",
     "venue": "Dan Electro's"
    }
   ]
@@ -2293,6 +2298,11 @@
     "venue": "Numbers"
    },
    {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-01-01",
+    "venue": "Numbers"
+   },
+   {
     "artist": "80\u2019s Night!",
     "date": "2027-01-02",
     "venue": "Numbers"
@@ -2410,18 +2420,8 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-28",
   "shows": [
-   {
-    "artist": "Boosie & Webbie - The Black Tie Experience",
-    "date": "2026-12-26",
-    "venue": "Smart Financial Centre"
-   },
-   {
-    "artist": "Love Actually in Concert",
-    "date": "2026-12-27",
-    "venue": "Smart Financial Centre"
-   },
    {
     "artist": "Joe, Leela James, Raheem DeVaughn",
     "date": "2027-01-17",
@@ -2503,33 +2503,13 @@
   "as_of": "2026-12-28",
   "shows": [
    {
-    "artist": "Ancestral Tongue",
-    "date": "2027-03-21",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Chinese New Year",
-    "date": "2027-02-06",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Clown Photoshoot 3-6",
-    "date": "2027-02-03",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
-    "venue": "Super Happy Fun Land"
-   },
-   {
     "artist": "Swamp Rock",
     "date": "2027-01-10",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Ancestral Tongue",
+    "date": "2027-03-21",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2538,8 +2518,28 @@
     "venue": "Super Happy Fun Land"
    },
    {
+    "artist": "Clown Photoshoot 3-6",
+    "date": "2027-02-03",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "Burgerworld",
     "date": "2027-01-08",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Chinese New Year",
+    "date": "2027-02-06",
     "venue": "Super Happy Fun Land"
    }
   ]
