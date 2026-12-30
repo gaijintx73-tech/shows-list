@@ -123,6 +123,11 @@
   "as_of": "2026-12-30",
   "shows": [
    {
+    "artist": "ATTIC",
+    "date": "2027-01-29",
+    "venue": "Axelrad"
+   },
+   {
     "artist": "Main Stage",
     "date": "2027-01-30",
     "venue": "Axelrad"
@@ -859,6 +864,11 @@
    },
    {
     "artist": "Moonlight Menagerie",
+    "date": "2027-03-15",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Karaoke Mondays",
     "date": "2027-03-15",
     "venue": "Dan Electro's"
    }
@@ -2003,11 +2013,6 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
-    "artist": "Shake Russell",
-    "date": "2027-02-05",
-    "venue": "McGonigel's Mucky Duck"
-   },
-   {
     "artist": "Alma Russ",
     "date": "2027-02-05",
     "venue": "McGonigel's Mucky Duck"
@@ -2425,18 +2430,8 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-30",
   "shows": [
-   {
-    "artist": "Boosie & Webbie - The Black Tie Experience",
-    "date": "2026-12-26",
-    "venue": "Smart Financial Centre"
-   },
-   {
-    "artist": "Love Actually in Concert",
-    "date": "2026-12-27",
-    "venue": "Smart Financial Centre"
-   },
    {
     "artist": "Joe, Leela James, Raheem DeVaughn",
     "date": "2027-01-17",
@@ -2503,13 +2498,13 @@
     "venue": "Stafford Centre"
    },
    {
-    "artist": "Soundbox Studios Birthday Bash 2027",
-    "date": "2027-01-23",
+    "artist": "Chiang Yu-Heng Live in Concert",
+    "date": "2027-01-22",
     "venue": "Stafford Centre"
    },
    {
-    "artist": "Liverpool Legends",
-    "date": "2027-02-02",
+    "artist": "Soundbox Studios Birthday Bash 2027",
+    "date": "2027-01-23",
     "venue": "Stafford Centre"
    }
   ]
@@ -2517,11 +2512,6 @@
  "Super Happy Fun Land": {
   "as_of": "2026-12-30",
   "shows": [
-   {
-    "artist": "Clown Photoshoot 3-6",
-    "date": "2027-02-03",
-    "venue": "Super Happy Fun Land"
-   },
    {
     "artist": "Jiggy Zaza",
     "date": "2027-01-23",
@@ -2533,18 +2523,13 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Chinese New Year",
-    "date": "2027-02-06",
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
-    "date": "2027-01-02",
+    "artist": "Clown Photoshoot 3-6",
+    "date": "2027-02-03",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2553,8 +2538,18 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
+    "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
+    "date": "2027-01-02",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Chinese New Year",
+    "date": "2027-02-06",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
    }
   ]
