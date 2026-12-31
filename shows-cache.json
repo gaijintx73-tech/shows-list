@@ -2168,12 +2168,12 @@
     "venue": "McGonigel's Mucky Duck"
    },
    {
-    "artist": "St Patricks Day Celebration Reserved Seating 5pm-9pm",
+    "artist": "St Patricks Day Celebration Reserved Seating 5pm-9:30pm",
     "date": "2027-03-17",
     "venue": "McGonigel's Mucky Duck"
    },
    {
-    "artist": "St Patricks Day Celebration Reserved Seating 5pm-9pm",
+    "artist": "St Patricks Day Celebration Reserved Seating 5pm-9:30pm",
     "date": "2027-03-17",
     "venue": "McGonigel's Mucky Duck"
    },
@@ -2445,18 +2445,8 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-31",
   "shows": [
-   {
-    "artist": "Boosie & Webbie - The Black Tie Experience",
-    "date": "2026-12-26",
-    "venue": "Smart Financial Centre"
-   },
-   {
-    "artist": "Love Actually in Concert",
-    "date": "2026-12-27",
-    "venue": "Smart Financial Centre"
-   },
    {
     "artist": "Joe, Leela James, Raheem DeVaughn",
     "date": "2027-01-17",
@@ -2538,23 +2528,8 @@
   "as_of": "2026-12-31",
   "shows": [
    {
-    "artist": "Manifesto",
-    "date": "2027-01-24",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jiggy Zaza",
-    "date": "2027-01-23",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Chinese New Year",
-    "date": "2027-02-06",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Swamp Rock",
-    "date": "2027-01-10",
+    "artist": "Burgerworld",
+    "date": "2027-01-08",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2563,13 +2538,28 @@
     "venue": "Super Happy Fun Land"
    },
    {
+    "artist": "Manifesto",
+    "date": "2027-01-24",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Chinese New Year",
+    "date": "2027-02-06",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "Jeffrey Lewis & The Voltage",
     "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Burgerworld",
-    "date": "2027-01-08",
+    "artist": "Swamp Rock",
+    "date": "2027-01-10",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Jiggy Zaza",
+    "date": "2027-01-23",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2810,6 +2800,11 @@
    {
     "artist": "Tommy Stinson & English Teeth",
     "date": "2027-02-12",
+    "venue": "The Continental Club"
+   },
+   {
+    "artist": "No Purpose / Enochian Project / Hot and Heavies present a Valentine's Day Affair",
+    "date": "2027-02-14",
     "venue": "The Continental Club"
    },
    {
