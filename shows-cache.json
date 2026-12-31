@@ -1,6 +1,6 @@
 {
  "1810 Ojeman": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Wendegos Vendetta, Johnny and the Hellhounds, Falsify, Bar Rats, Iperion",
@@ -10,7 +10,7 @@
   ]
  },
  "713 Music Hall": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Alan Walker",
@@ -120,7 +120,7 @@
   ]
  },
  "Axelrad Beer Garden": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "ATTIC",
@@ -145,7 +145,7 @@
   ]
  },
  "BFE Rock Club": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Seek and Destroyerz (Metallica tribute), The Virulent (Megadeth tribute), One More Light (Linkin Park tribute), The Untouchables (Korn tribute), Fake It (Seether tribute)",
@@ -160,13 +160,8 @@
   ]
  },
  "Bad Astronaut Brewing": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
-   {
-    "artist": "Karaoke Wednesday Cumbia Night",
-    "date": "2026-12-30",
-    "venue": "Bad Astronaut Brewing"
-   },
    {
     "artist": "Gio Chamba Live in Houston w / Cucucuy",
     "date": "2027-01-02",
@@ -265,7 +260,7 @@
   ]
  },
  "Bayou Music Center": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Daughtry - 20 Years Unplugged Tour",
@@ -345,13 +340,8 @@
   ]
  },
  "DUCTWORK": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
-   {
-    "artist": "Galantis (18 and Over)",
-    "date": "2026-12-30",
-    "venue": "DUCTWORK"
-   },
    {
     "artist": "MK - Ages",
     "date": "2026-12-31",
@@ -383,8 +373,18 @@
     "venue": "DUCTWORK"
    },
    {
+    "artist": "Blanke - Ages",
+    "date": "2027-01-22",
+    "venue": "DUCTWORK"
+   },
+   {
     "artist": "DJ Pauly D - Ages",
     "date": "2027-01-23",
+    "venue": "DUCTWORK"
+   },
+   {
+    "artist": "Ship Wrek - ages",
+    "date": "2027-01-29",
     "venue": "DUCTWORK"
    },
    {
@@ -470,13 +470,8 @@
   ]
  },
  "Dan Electro's Guitar Bar": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
-   {
-    "artist": "Texas Tyson Webb and the Outlaw Boogie + The Amazing Bozo",
-    "date": "2026-12-30",
-    "venue": "Dan Electro's"
-   },
    {
     "artist": "A Very Funky New Years w/ Bayou City Funk, Griffin Swank & the Hubble Space Parade + Oliver Penn",
     "date": "2026-12-31",
@@ -550,6 +545,11 @@
    {
     "artist": "Shawn Allen\u2019s Music Mixer & Jam",
     "date": "2027-01-12",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Drew Daniels & The Dakotas",
+    "date": "2027-01-13",
     "venue": "Dan Electro's"
    },
    {
@@ -1165,7 +1165,7 @@
   ]
  },
  "House of Blues Houston": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "OZZ - A Tribute to Ozzy Osbourne",
@@ -1625,7 +1625,7 @@
   ]
  },
  "Houston Arena Theatre": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Morris Day & The Time, The Bar-Kays & Sheila E",
@@ -1780,13 +1780,8 @@
   ]
  },
  "McGonigel's Mucky Duck": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
-   {
-    "artist": "Irish Session",
-    "date": "2026-12-30",
-    "venue": "McGonigel's Mucky Duck"
-   },
    {
     "artist": "Fiddles at 4, Midnight at 6",
     "date": "2026-12-31",
@@ -2300,7 +2295,7 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Numbers New Year\u2019s Eve 2026 \u2013 2027!",
@@ -2335,22 +2330,42 @@
   ]
  },
  "Rudyard's": {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-31",
   "shows": [
    {
-    "artist": "Shafi Hossain",
-    "date": "2026-12-19",
+    "artist": "Ryan Conner - Saturday 7:30",
+    "date": "2027-01-16",
     "venue": "Rudyard's"
    },
    {
-    "artist": "Shafi Hossain",
-    "date": "2026-12-19",
+    "artist": "Ryan Conner - Saturday 9:30",
+    "date": "2027-01-16",
+    "venue": "Rudyard's"
+   },
+   {
+    "artist": "Jack Shaw - Friday 7:30",
+    "date": "2027-01-22",
+    "venue": "Rudyard's"
+   },
+   {
+    "artist": "Jack Shaw - Friday 9:30",
+    "date": "2027-01-22",
+    "venue": "Rudyard's"
+   },
+   {
+    "artist": "Jack Shaw - Saturday 7:30",
+    "date": "2027-01-23",
+    "venue": "Rudyard's"
+   },
+   {
+    "artist": "Jack Shaw- Saturday 9:30",
+    "date": "2027-01-23",
     "venue": "Rudyard's"
    }
   ]
  },
  "Scout Bar": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Double Vision- a tribute to Foreigner - Ages",
@@ -2430,8 +2445,18 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-20",
   "shows": [
+   {
+    "artist": "Boosie & Webbie - The Black Tie Experience",
+    "date": "2026-12-26",
+    "venue": "Smart Financial Centre"
+   },
+   {
+    "artist": "Love Actually in Concert",
+    "date": "2026-12-27",
+    "venue": "Smart Financial Centre"
+   },
    {
     "artist": "Joe, Leela James, Raheem DeVaughn",
     "date": "2027-01-17",
@@ -2490,7 +2515,7 @@
   ]
  },
  "Stafford Centre": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Commissioner Grady Prestage's Black Tie Party",
@@ -2510,16 +2535,21 @@
   ]
  },
  "Super Happy Fun Land": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
+   {
+    "artist": "Manifesto",
+    "date": "2027-01-24",
+    "venue": "Super Happy Fun Land"
+   },
    {
     "artist": "Jiggy Zaza",
     "date": "2027-01-23",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Burgerworld",
-    "date": "2027-01-08",
+    "artist": "Chinese New Year",
+    "date": "2027-02-06",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2533,6 +2563,16 @@
     "venue": "Super Happy Fun Land"
    },
    {
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
+    "venue": "Super Happy Fun Land"
+   },
+   {
+    "artist": "Burgerworld",
+    "date": "2027-01-08",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "Ancestral Tongue",
     "date": "2027-03-21",
     "venue": "Super Happy Fun Land"
@@ -2541,21 +2581,11 @@
     "artist": "Saveroku, hereonplanetmars, Brennan John, Mary Ann Hurtado",
     "date": "2027-01-02",
     "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Chinese New Year",
-    "date": "2027-02-06",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
-    "venue": "Super Happy Fun Land"
    }
   ]
  },
  "The Bronze Peacock": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Brothel in Belize",
@@ -2730,7 +2760,7 @@
   ]
  },
  "The Continental Club": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Disco Expressions' Disco New Year",
@@ -2840,7 +2870,7 @@
   ]
  },
  "The End": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Pretty In Punk w/ Boof, War Bride, Tonya And The Hardings and More",
@@ -3025,13 +3055,8 @@
   ]
  },
  "The Rustic (Post Oak)": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
-   {
-    "artist": "Randy Lee Holland",
-    "date": "2026-12-30",
-    "venue": "The Rustic"
-   },
    {
     "artist": "Chris Hughes",
     "date": "2027-01-01",
@@ -3470,7 +3495,7 @@
   ]
  },
  "The Secret Group": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "As Cities Burn",
@@ -3515,7 +3540,7 @@
   ]
  },
  "Toyota Center": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Andrea Bocelli",
@@ -3640,7 +3665,7 @@
   ]
  },
  "Warehouse Live Midtown": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
    {
     "artist": "Thrower w/ Lavi Bly",
@@ -3735,13 +3760,8 @@
   ]
  },
  "White Oak Music Hall": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "shows": [
-   {
-    "artist": "Ghostland Observatory",
-    "date": "2026-12-30",
-    "venue": "White Oak Music Hall"
-   },
    {
     "artist": "Magoo",
     "date": "2027-01-01",
@@ -3958,12 +3978,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Christopher ANTON w Route 101: Depeche Mode Tribute & Vertigo Blue TM",
+    "artist": "Twin Temple: Doomed Lovers Tour",
     "date": "2027-03-13",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Twin Temple: Doomed Lovers Tour",
+    "artist": "Christopher ANTON w Route 101: Depeche Mode Tribute & Vertigo Blue TM",
     "date": "2027-03-13",
     "venue": "White Oak Music Hall"
    },
@@ -3993,12 +4013,12 @@
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Earth To Eve",
+    "artist": "Digable Planets",
     "date": "2027-03-24",
     "venue": "White Oak Music Hall"
    },
    {
-    "artist": "Digable Planets",
+    "artist": "Earth To Eve",
     "date": "2027-03-24",
     "venue": "White Oak Music Hall"
    },
