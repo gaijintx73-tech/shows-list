@@ -518,6 +518,11 @@
     "venue": "Dan Electro's"
    },
    {
+    "artist": "The Meteorites and Buff Speedy live at Dan Electros",
+    "date": "2027-01-10",
+    "venue": "Dan Electro's"
+   },
+   {
     "artist": "Houston Business Group Happy Hour",
     "date": "2027-01-11",
     "venue": "Dan Electro's"
@@ -640,6 +645,11 @@
    {
     "artist": "Leon III \"Candy Cigarettes\" Record Release",
     "date": "2027-01-28",
+    "venue": "Dan Electro's"
+   },
+   {
+    "artist": "Son Bayou + LLamativa w DJ Bientejana",
+    "date": "2027-01-29",
     "venue": "Dan Electro's"
    },
    {
@@ -854,11 +864,6 @@
    },
    {
     "artist": "Moonlight Menagerie",
-    "date": "2027-03-15",
-    "venue": "Dan Electro's"
-   },
-   {
-    "artist": "Karaoke Mondays",
     "date": "2027-03-15",
     "venue": "Dan Electro's"
    }
@@ -2280,13 +2285,8 @@
   ]
  },
  "Numbers": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "shows": [
-   {
-    "artist": "Numbers New Year\u2019s Eve 2026 \u2013 2027!",
-    "date": "2026-12-31",
-    "venue": "Numbers"
-   },
    {
     "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
     "date": "2027-01-01",
@@ -2298,8 +2298,18 @@
     "venue": "Numbers"
    },
    {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-01-08",
+    "venue": "Numbers"
+   },
+   {
     "artist": "#bowieallnight!",
     "date": "2027-01-09",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-01-15",
     "venue": "Numbers"
    },
    {
@@ -2310,6 +2320,121 @@
    {
     "artist": "LEAETHER STRIP",
     "date": "2027-01-17",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-01-22",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-01-29",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-02-05",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-02-12",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-02-19",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-02-26",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-03-05",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-03-12",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-03-19",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-03-26",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-04-02",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-04-09",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-04-16",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-04-23",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-04-30",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-05-07",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-05-14",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-05-21",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-05-28",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-06-04",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-06-11",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-06-18",
+    "venue": "Numbers"
+   },
+   {
+    "artist": "Classic Numbers EVERY Friday w/ Dj Wes Wallace",
+    "date": "2027-06-25",
     "venue": "Numbers"
    }
   ]
@@ -2435,18 +2560,8 @@
   ]
  },
  "Smart Financial Centre": {
-  "as_of": "2026-12-20",
+  "as_of": "2027-01-01",
   "shows": [
-   {
-    "artist": "Boosie & Webbie - The Black Tie Experience",
-    "date": "2026-12-26",
-    "venue": "Smart Financial Centre"
-   },
-   {
-    "artist": "Love Actually in Concert",
-    "date": "2026-12-27",
-    "venue": "Smart Financial Centre"
-   },
    {
     "artist": "Joe, Leela James, Raheem DeVaughn",
     "date": "2027-01-17",
@@ -2501,6 +2616,11 @@
     "artist": "Morat",
     "date": "2027-03-13",
     "venue": "Smart Financial Centre"
+   },
+   {
+    "artist": "BeBe & CeCe Winans",
+    "date": "2027-04-23",
+    "venue": "Smart Financial Centre"
    }
   ]
  },
@@ -2528,6 +2648,11 @@
   "as_of": "2027-01-01",
   "shows": [
    {
+    "artist": "Burgerworld",
+    "date": "2027-01-08",
+    "venue": "Super Happy Fun Land"
+   },
+   {
     "artist": "Clown Photoshoot 3-6",
     "date": "2027-02-03",
     "venue": "Super Happy Fun Land"
@@ -2538,13 +2663,8 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Burgerworld",
-    "date": "2027-01-08",
-    "venue": "Super Happy Fun Land"
-   },
-   {
-    "artist": "Ancestral Tongue",
-    "date": "2027-03-21",
+    "artist": "Manifesto",
+    "date": "2027-01-24",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2553,13 +2673,13 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Jeffrey Lewis & The Voltage",
-    "date": "2027-02-13",
+    "artist": "Chinese New Year",
+    "date": "2027-02-06",
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Manifesto",
-    "date": "2027-01-24",
+    "artist": "Jeffrey Lewis & The Voltage",
+    "date": "2027-02-13",
     "venue": "Super Happy Fun Land"
    },
    {
@@ -2568,8 +2688,8 @@
     "venue": "Super Happy Fun Land"
    },
    {
-    "artist": "Chinese New Year",
-    "date": "2027-02-06",
+    "artist": "Ancestral Tongue",
+    "date": "2027-03-21",
     "venue": "Super Happy Fun Land"
    }
   ]
